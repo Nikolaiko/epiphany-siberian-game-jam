@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b18gck5d1ddjh"]
+
+[ext_resource type="Script" uid="uid://cbouk6svxbwia" path="res://ui/debug_menu/findings_row/findings_row.gd" id="1_oq04g"]
+
+[node name="HBoxContainer" type="HBoxContainer" unique_id=1071550937]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_oq04g")
+
+[node name="Name" type="Label" parent="." unique_id=1632581674]
+layout_mode = 2
+
+[node name="RevertButton" type="Button" parent="." unique_id=2032472373]
+layout_mode = 2
+text = "Remove"
+
+[connection signal="pressed" from="RevertButton" to="." method="_on_reset_requested"]
