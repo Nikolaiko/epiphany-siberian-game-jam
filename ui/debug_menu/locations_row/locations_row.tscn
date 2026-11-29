@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://b132tsoyrs23y"]
+
+[ext_resource type="Script" uid="uid://n58jyq81s3pg" path="res://ui/debug_menu/locations_row/locations_row.gd" id="1_oawrf"]
+
+[node name="LocationsRow" type="HBoxContainer" unique_id=925834265]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_oawrf")
+
+[node name="Name" type="Label" parent="." unique_id=1304496136]
+layout_mode = 2
+text = "TExt  "
+
+[node name="RevertButton" type="Button" parent="." unique_id=154790964]
+layout_mode = 2
+text = "Revert"
+
+[connection signal="pressed" from="RevertButton" to="." method="_on_reset_requested"]

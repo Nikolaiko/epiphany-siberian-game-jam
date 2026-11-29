@@ -15,7 +15,9 @@ const CAFE_BACKGROUND: Texture2D = preload("res://assets/art/backgrounds/bg_cafe
 const MYTH_BACKGROUND: Texture2D = preload("res://assets/art/backgrounds/bg_student_myth.png")
 const NOTES_BACKGROUND: Texture2D = preload("res://assets/art/backgrounds/bg_cafe_notebook.png")
 const GLEB_BACKGROUND: Texture2D = preload("res://assets/art/backgrounds/bg_cafe_gleb.png")
-const GLEB_DIALOGUE_BACKGROUND: Texture2D = preload("res://assets/art/backgrounds/bg_cafe_gleb_dialogue.png")
+const GLEB_DIALOGUE_BACKGROUND: Texture2D = preload(
+	"res://assets/art/backgrounds/bg_cafe_gleb_dialogue.png"
+)
 
 const GLEB_CALM_AVATAR: Texture2D = preload("res://assets/art/portraits/portrait_gleb_calm.png")
 const GLEB_SMIRK_AVATAR: Texture2D = preload("res://assets/art/portraits/portrait_gleb_smirk.png")
@@ -23,18 +25,19 @@ const STUDENT_CALM_AVATAR: Texture2D = preload(
 	"res://assets/art/portraits/portrait_student_calm.png"
 )
 
+var _current_line: DialogueLine
+var _busy: bool = false
+
 @onready var _dialogue_text: DialogueLabel = %DialogueText
 @onready var _next_button: Button = %NextButton
 @onready var _background: TextureRect = $BackgroundContainer/TextureRect
 @onready var _avatar: TextureRect = %Portrait
 @onready var _avatar_title: Label = %Speaker
 
-var _current_line: DialogueLine
-var _busy: bool = false
-
 
 func _ready() -> void:
 	_show_line("start")
+
 
 func _show_line(line_id: String) -> void:
 	_busy = true
@@ -61,6 +64,7 @@ func _show_line(line_id: String) -> void:
 	_busy = false
 	_next_button.grab_focus()
 
+
 func _apply_background() -> void:
 	match _current_line.get_tag_value("bg"):
 		"cafe":
@@ -73,6 +77,7 @@ func _apply_background() -> void:
 			_background.texture = GLEB_BACKGROUND
 		"talk":
 			_background.texture = GLEB_DIALOGUE_BACKGROUND
+
 
 func _apply_portrait() -> void:
 	_avatar.visible = true
@@ -90,6 +95,7 @@ func _apply_portrait() -> void:
 			_avatar.texture = null
 			_avatar.visible = false
 
+
 func _on_start_button_pressed() -> void:
 	if _busy or _current_line == null:
 		return
@@ -100,10 +106,12 @@ func _on_start_button_pressed() -> void:
 
 	await _show_line(_current_line.next_id)
 
+
 func _on_dialogue_text_gui_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
 		_dialogue_text.accept_event()
 		_on_start_button_pressed()
+
 
 func _give_cards() -> void:
 	GameState.give_card(CARD_K1)

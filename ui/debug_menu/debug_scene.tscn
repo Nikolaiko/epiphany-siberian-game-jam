@@ -48,9 +48,17 @@ layout_mode = 2
 layout_mode = 2
 text = "Locations"
 
+[node name="LocationsList" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/DebugOptions/Locations" unique_id=250336740]
+unique_name_in_owner = true
+layout_mode = 2
+
 [node name="Findings" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/DebugOptions" unique_id=1545500461]
 layout_mode = 2
 
 [node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/DebugOptions/Findings" unique_id=576096056]
 layout_mode = 2
 text = "Findings"
+
+[node name="FindingsList" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/DebugOptions/Findings" unique_id=1872552492]
+unique_name_in_owner = true
+layout_mode = 2
