@@ -13,6 +13,8 @@ extends Control
 @onready var item_4: EntityItem = %Item_4 as EntityItem
 @onready var item_5: EntityItem = %Item_5 as EntityItem
 
+var _items: Array[EntityItem] = []
+
 func _ready() -> void:
     tab1.button_group = tabs_group
     tab2.button_group = tabs_group
@@ -25,11 +27,25 @@ func _ready() -> void:
 
     tab1.button_pressed = true
 
+    _items.append(item_1)
+    _items.append(item_2)
+    _items.append(item_3)
+    _items.append(item_4)
+    _items.append(item_5)
+
     item_1.button_group = items_group
     item_2.button_group = items_group
     item_3.button_group = items_group
     item_4.button_group = items_group
     item_5.button_group = items_group
+
+    var cards: Array[CardData] = GameData.cards.keys()
+    for index in range(cards.size()):
+        var card = cards[index]
+        var item = _items[index]
+
+        item.
+
 
     item_1.button_pressed = true
 

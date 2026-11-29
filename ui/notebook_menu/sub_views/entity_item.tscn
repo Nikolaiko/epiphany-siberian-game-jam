@@ -33,6 +33,7 @@ theme_override_constants/margin_bottom = 6
 layout_mode = 2
 
 [node name="Number" type="Label" parent="MarginContainer/HBoxContainer" unique_id=1996411008]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 1
 theme_override_colors/font_color = Color(0.29803923, 0.24313726, 0.14117648, 1)
@@ -41,6 +42,7 @@ text = "1"
 vertical_alignment = 1
 
 [node name="Name" type="Label" parent="MarginContainer/HBoxContainer" unique_id=1869235968]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.29803923, 0.24313726, 0.14117648, 1)
@@ -48,7 +50,8 @@ theme_override_fonts/font = ExtResource("6_hdy7w")
 text = "Доспехи"
 clip_text = true
 
-[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer" unique_id=709444367]
+[node name="Icon" type="TextureRect" parent="MarginContainer/HBoxContainer" unique_id=709444367]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(16, 16)
 layout_mode = 2
 size_flags_vertical = 4
