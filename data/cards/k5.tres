@@ -5,6 +5,7 @@
 [resource]
 script = ExtResource("1_tc1uo")
 id = &"k5"
+short_text = "Кто с мечом..."
 myth_text = "Невский сказал: «Кто с мечом к нам придёт, от меча и погибнет»"
 fact_text = "Фразу написали для фильма 1938 года. Слова из Жития: «Не в силе Бог, но в правде»"
 metadata/_custom_type_script = "uid://cl5iyhsddn73a"

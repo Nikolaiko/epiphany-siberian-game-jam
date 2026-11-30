@@ -1,16 +1,20 @@
 [gd_scene format=3 uid="uid://d0oj2kn75fvvb"]
 
 [ext_resource type="PackedScene" uid="uid://ps4p66sdphoh" path="res://locations/walkable_city/tile_map_layer.tscn" id="1_4io2a"]
+[ext_resource type="Script" uid="uid://dwfaaw2l4rfq8" path="res://locations/walkable_city/walkable_city_scene.gd" id="1_i32ju"]
 [ext_resource type="PackedScene" uid="uid://bx03gp2og7w88" path="res://locations/walkable_city/player.tscn" id="2_kfcon"]
 [ext_resource type="Texture2D" uid="uid://dns1l0480geqq" path="res://assets/art/ui/ui_button_notebook_active.png" id="3_o453v"]
 [ext_resource type="Texture2D" uid="uid://gyvchsjttn8v" path="res://assets/art/ui/ui_button_notebook_pressed.png" id="4_i32ju"]
 [ext_resource type="Texture2D" uid="uid://bhkvs1cktjv27" path="res://assets/art/ui/ui_button_notebook_rollover.png" id="5_ir566"]
 [ext_resource type="Texture2D" uid="uid://b7ao2n6qqmht1" path="res://assets/art/ui/ui_button_notebook_disabled.png" id="6_aey2h"]
-[ext_resource type="Texture2D" uid="uid://xcgikoh2b7gt" path="res://locations/walkable_city/ui_button_notebook_active.png" id="7_q4krr"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_o453v"]
+load_path = "res://.godot/imported/ui_button_notebook_active.png-9fb0d8b4ffcd32006fa53ca833426e48.ctex"
 
 [node name="City" type="Node2D" unique_id=1172459295]
 y_sort_enabled = true
 texture_filter = 1
+script = ExtResource("1_i32ju")
 
 [node name="TileMapLayer" parent="." unique_id=945883039 instance=ExtResource("1_4io2a")]
 
@@ -47,7 +51,7 @@ texture_normal = ExtResource("3_o453v")
 texture_pressed = ExtResource("4_i32ju")
 texture_hover = ExtResource("5_ir566")
 texture_disabled = ExtResource("6_aey2h")
-texture_focused = ExtResource("7_q4krr")
+texture_focused = SubResource("CompressedTexture2D_o453v")
 
 [node name="Title" type="Label" parent="CanvasLayer/MarginContainer/NotebookButton" unique_id=890275433]
 layout_mode = 0
@@ -72,3 +76,5 @@ theme_override_font_sizes/font_size = 8
 text = "Tab"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[connection signal="pressed" from="CanvasLayer/MarginContainer/NotebookButton" to="." method="_notebook_button_click"]

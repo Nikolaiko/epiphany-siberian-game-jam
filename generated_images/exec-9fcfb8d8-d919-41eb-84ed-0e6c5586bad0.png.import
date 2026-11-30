@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c5p3hsaqlwqko"
-path="res://.godot/imported/ui_button_notebook_disabled.png-5d922137d339f3898d0e5d73157f42ef.ctex"
+uid="uid://be4kjc22jeuf7"
+path="res://.godot/imported/exec-9fcfb8d8-d919-41eb-84ed-0e6c5586bad0.png-a38ea69c71b750eb10af131e3c8a58cb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://locations/walkable_city/ui_button_notebook_disabled.png"
-dest_files=["res://.godot/imported/ui_button_notebook_disabled.png-5d922137d339f3898d0e5d73157f42ef.ctex"]
+source_file="res://generated_images/exec-9fcfb8d8-d919-41eb-84ed-0e6c5586bad0.png"
+dest_files=["res://.godot/imported/exec-9fcfb8d8-d919-41eb-84ed-0e6c5586bad0.png-a38ea69c71b750eb10af131e3c8a58cb.ctex"]
 
 [params]
 

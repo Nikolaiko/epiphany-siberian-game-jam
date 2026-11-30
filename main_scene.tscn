@@ -4,6 +4,9 @@
 [ext_resource type="PackedScene" uid="uid://ckgnd5n5gh53q" path="res://ui/debug_scene/debug_scene.tscn" id="2_2c62f"]
 [ext_resource type="PackedScene" uid="uid://dq6tfl8ulhaa0" path="res://ui/notebook_menu/notebook_menu.tscn" id="3_gyfs4"]
 
+[sub_resource type="ButtonGroup" id="ButtonGroup_gyfs4"]
+resource_name = "TabsGroup"
+
 [node name="MainScene" type="Node2D" unique_id=1627001265]
 process_mode = 3
 script = ExtResource("1_0f027")
@@ -18,3 +21,4 @@ layer = 10
 
 [node name="NotebookMenu" parent="NotebookLayer" unique_id=980607780 instance=ExtResource("3_gyfs4")]
 visible = false
+tabs_group = SubResource("ButtonGroup_gyfs4")

@@ -1,6 +1,13 @@
 class_name NotebookScene
 extends Control
 
+const CHECKED_LIGHT: Texture2D = preload("res://assets/art/ui/notebook/icons/icon_notebook_verified_light.png")
+const CHECKED: Texture2D = preload("res://assets/art/ui/notebook/icons/icon_notebook_verified.png")
+
+const UNCHECKED_LIGHT: Texture2D = preload("res://assets/art/ui/notebook/icons/icon_notebook_unchecked_light.png")
+const UNCHECKED: Texture2D = preload("res://assets/art/ui/notebook/icons/icon_notebook_unchecked.png")
+
+
 @export var tabs_group: ButtonGroup = ButtonGroup.new()
 @export var items_group: ButtonGroup = ButtonGroup.new()
 
@@ -16,6 +23,9 @@ extends Control
 var _items: Array[EntityItem] = []
 
 func _ready() -> void:
+
+    GameData.card_given.connect(_on_card_given)
+
     tab1.button_group = tabs_group
     tab2.button_group = tabs_group
 
@@ -39,15 +49,15 @@ func _ready() -> void:
     item_4.button_group = items_group
     item_5.button_group = items_group
 
-    var cards: Array[CardData] = GameData.cards.keys()
-    for index in range(cards.size()):
-        var card = cards[index]
-        var item = _items[index]
+func _on_card_given(card: CardData) -> void:
+    var index: int =_items.find_custom(
+        func(item: EntityItem) -> bool: return item.item_ready == false
+    )
 
-        item.
-
-
-    item_1.button_pressed = true
+    if index != -1:
+        var item: EntityItem = _items[index]
+        var card_side: GameData.CardSide = GameData.cards[card]
+        item.init_data(index, card.short_text, card_side)
 
 func _on_tab_changed(_is_on: bool) -> void:
     print(_is_on)

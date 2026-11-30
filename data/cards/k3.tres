@@ -5,6 +5,7 @@
 [resource]
 script = ExtResource("1_p044x")
 id = &"k3"
+short_text = "Подо льдом"
 myth_text = "Немцы провалились под лёд и утонули"
 fact_text = "Ни русская летопись, ни немецкая хроника, ни Житие этого не пишут. Тонущих рыцарей прославил фильм 1938 года"
 metadata/_custom_type_script = "uid://cl5iyhsddn73a"

@@ -31,7 +31,10 @@ func _on_exit_game_pressed() -> void:
 	get_tree().quit()
 
 func _on_scene_opened(scene: Node) -> void:
-	_notebook_available = scene.scene_file_path == CITY_SCENE.resource_path
+	if scene.scene_file_path == CITY_SCENE.resource_path:
+		_notebook_available = scene.scene_file_path == CITY_SCENE.resource_path
+		var city_scene: WalkableCityScene = scene as WalkableCityScene
+		city_scene.notebook_button_pressed.connect(_toggle_notebook)
 
 func _on_history_scene_closed() -> void:
 	var city_scene: Node = CITY_SCENE.instantiate()
