@@ -9,7 +9,6 @@
 [ext_resource type="Texture2D" uid="uid://b7ao2n6qqmht1" path="res://assets/art/ui/ui_button_notebook_disabled.png" id="6_aey2h"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_o453v"]
-load_path = "res://.godot/imported/ui_button_notebook_active.png-9fb0d8b4ffcd32006fa53ca833426e48.ctex"
 
 [node name="City" type="Node2D" unique_id=1172459295]
 y_sort_enabled = true
@@ -19,6 +18,7 @@ script = ExtResource("1_i32ju")
 [node name="TileMapLayer" parent="." unique_id=945883039 instance=ExtResource("1_4io2a")]
 
 [node name="Player" parent="." unique_id=938097307 instance=ExtResource("2_kfcon")]
+unique_name_in_owner = true
 position = Vector2(136, 232)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1604415086]

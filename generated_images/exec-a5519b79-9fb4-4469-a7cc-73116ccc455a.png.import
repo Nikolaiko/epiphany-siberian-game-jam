@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dhyonvwd48alt"
-path="res://.godot/imported/leva.png-c23fe37754d2428f95224ea5222c7f9d.ctex"
+uid="uid://b26q7ihoia4cc"
+path="res://.godot/imported/exec-a5519b79-9fb4-4469-a7cc-73116ccc455a.png-f9f0d731c0599721e35111ea1827d59a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://minigames/comparison_minigame/images/leva.png"
-dest_files=["res://.godot/imported/leva.png-c23fe37754d2428f95224ea5222c7f9d.ctex"]
+source_file="res://generated_images/exec-a5519b79-9fb4-4469-a7cc-73116ccc455a.png"
+dest_files=["res://.godot/imported/exec-a5519b79-9fb4-4469-a7cc-73116ccc455a.png-f9f0d731c0599721e35111ea1827d59a.ctex"]
 
 [params]
 

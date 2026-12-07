@@ -6,7 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://ckwpl3lkfaljo" path="res://assets/art/ui/notebook/entries/ui_notebook_entry_disabled.png" id="4_j2oir"]
 [ext_resource type="Texture2D" uid="uid://4rubax27ljm6" path="res://assets/art/ui/notebook/entries/ui_notebook_entry_focus.png" id="5_iag3o"]
 [ext_resource type="FontFile" uid="uid://bglj5ubpul8ap" path="res://assets/fonts/MrPixel.ttf" id="6_hdy7w"]
-[ext_resource type="Script" uid="uid://bmqup0hnm86ea" path="res://ui/notebook_menu/sub_views/entity_item.gd" id="6_j2oir"]
+[ext_resource type="Script" uid="uid://bmqup0hnm86ea" path="res://ui/notebook_menu/sub_views/entity_item/entity_item.gd" id="6_j2oir"]
 [ext_resource type="Texture2D" uid="uid://cttmkj38rddag" path="res://assets/art/ui/notebook/icons/icon_notebook_verified_light.png" id="6_ka5l5"]
 
 [node name="EntityButton" type="TextureButton" unique_id=918696861]

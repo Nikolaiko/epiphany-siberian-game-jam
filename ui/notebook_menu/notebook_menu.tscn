@@ -8,8 +8,8 @@
 [ext_resource type="Texture2D" uid="uid://bs2g7bgtmynec" path="res://assets/art/ui/notebook/buttons/ui_notebook_close_hover.png" id="4_q03li"]
 [ext_resource type="Texture2D" uid="uid://bsuxof2g2r21f" path="res://assets/art/ui/notebook/buttons/ui_notebook_close_disabled.png" id="5_7doqe"]
 [ext_resource type="Texture2D" uid="uid://bp3xbp24hanw5" path="res://assets/art/ui/notebook/buttons/ui_notebook_close_focus.png" id="6_g4av7"]
-[ext_resource type="PackedScene" uid="uid://bq5ud113s514y" path="res://ui/notebook_menu/sub_views/entity_item.tscn" id="12_ae1ir"]
-[ext_resource type="PackedScene" uid="uid://u1qqeya54gs0" path="res://ui/notebook_menu/tab_name_item/tab_name_item.tscn" id="13_0ysfm"]
+[ext_resource type="PackedScene" uid="uid://bq5ud113s514y" path="res://ui/notebook_menu/sub_views/entity_item/entity_item.tscn" id="12_ae1ir"]
+[ext_resource type="PackedScene" uid="uid://u1qqeya54gs0" path="res://ui/notebook_menu/sub_views/tab_name_item/tab_name_item.tscn" id="13_0ysfm"]
 [ext_resource type="StyleBox" path="res://assets/art/ui/notebook/panels/ui_notebook_source.tres" id="14_msold"]
 [ext_resource type="Texture2D" uid="uid://gn0tnimjksfi" path="res://assets/art/ui/notebook/buttons/ui_notebook_action_normal.png" id="15_o2uf8"]
 [ext_resource type="Texture2D" uid="uid://couok373kxt71" path="res://assets/art/ui/notebook/buttons/ui_notebook_action_pressed.png" id="16_vd4vr"]
@@ -106,12 +106,13 @@ size_flags_horizontal = 3
 theme_override_constants/separation = 10
 
 [node name="CardText" type="Label" parent="Book/CardDetail/ScrollContainer/VBoxContainer" unique_id=122697602]
+unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.29803923, 0.24313726, 0.14117648, 1)
-text = "Текст"
 autowrap_mode = 3
 
 [node name="SourcePanel" type="PanelContainer" parent="Book/CardDetail/ScrollContainer/VBoxContainer" unique_id=1406903875]
+unique_name_in_owner = true
 layout_mode = 2
 mouse_filter = 1
 theme_override_styles/panel = ExtResource("14_msold")
@@ -122,16 +123,15 @@ layout_mode = 2
 [node name="SourceTitle" type="Label" parent="Book/CardDetail/ScrollContainer/VBoxContainer/SourcePanel/VBoxContainer" unique_id=506762746]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.29803923, 0.24313726, 0.14117648, 1)
-text = "Title"
 autowrap_mode = 3
 
 [node name="SourceText" type="Label" parent="Book/CardDetail/ScrollContainer/VBoxContainer/SourcePanel/VBoxContainer" unique_id=1348376253]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.29803923, 0.24313726, 0.14117648, 1)
-text = "Text"
 autowrap_mode = 3
 
 [node name="PreviousButton" type="TextureButton" parent="Book/CardDetail" unique_id=13291137]
+unique_name_in_owner = true
 layout_mode = 0
 offset_left = 213.0
 offset_top = 252.0
@@ -157,31 +157,32 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="ItemId" type="Label" parent="Book/CardDetail" unique_id=620064305]
+unique_name_in_owner = true
 layout_mode = 0
 offset_left = 213.0
 offset_top = 45.0
 offset_right = 363.0
 offset_bottom = 65.0
 theme_override_colors/font_color = Color(0.29803923, 0.24313726, 0.14117648, 1)
-text = "K2/Факт"
 
 [node name="LocationName" type="Label" parent="Book/CardDetail" unique_id=1763834014]
+unique_name_in_owner = true
 layout_mode = 0
 offset_left = 376.0
 offset_top = 45.0
 offset_right = 454.0
 offset_bottom = 65.0
 theme_override_colors/font_color = Color(0.29803923, 0.24313726, 0.14117648, 1)
-text = "Музей"
 
 [node name="CardTitle" type="Label" parent="Book/CardDetail" unique_id=643273832]
+unique_name_in_owner = true
 layout_mode = 0
 offset_left = 213.0
 offset_top = 67.0
 offset_right = 454.0
 offset_bottom = 110.0
 theme_override_colors/font_color = Color(0.29803923, 0.24313726, 0.14117648, 1)
-text = "Заголовок
+text = "
 "
 
 [node name="Title" type="Label" parent="Book" unique_id=852430804]
@@ -194,6 +195,7 @@ theme_override_colors/font_color = Color(0.99215686, 0.79607844, 0.6901961, 1)
 text = "Блокнот доклада"
 
 [node name="CloseButton" type="TextureButton" parent="Book" unique_id=767821236]
+unique_name_in_owner = true
 layout_mode = 0
 offset_left = 448.0
 offset_top = 10.0
@@ -227,6 +229,7 @@ offset_top = 12.0
 offset_right = 418.0
 offset_bottom = 36.0
 toggle_mode = true
+tab_type = 1
 
 [node name="SubTitle" type="Label" parent="Book" unique_id=1829841262]
 layout_mode = 0
@@ -239,6 +242,7 @@ text = "Мои тезисы"
 vertical_alignment = 1
 
 [node name="CounterLabel" type="Label" parent="Book" unique_id=1451170600]
+unique_name_in_owner = true
 layout_mode = 0
 offset_left = 151.0
 offset_top = 37.0
@@ -288,4 +292,5 @@ offset_top = 253.0
 offset_right = 178.0
 offset_bottom = 273.0
 theme_override_colors/font_color = Color(0.29803923, 0.24313726, 0.14117648, 1)
-text = "Название айтема"
+theme_override_font_sizes/font_size = 11
+text = "Ледовое Побоище / 1242"

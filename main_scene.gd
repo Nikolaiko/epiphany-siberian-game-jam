@@ -5,6 +5,8 @@ const TITLE_SCENE: PackedScene = preload("res://ui/title_scene/title_scene.tscn"
 const STORY_SCENE: PackedScene = preload("res://locations/history/initial_story.tscn")
 const CITY_SCENE: PackedScene = preload("res://locations/walkable_city/City.tscn")
 
+const MUSEUM_INITIAL_DIALOG_SCENE: PackedScene = preload("res://locations/museum/initial_dialog/museum_initial_dialog.tscn")
+
 var history_scene: StoryScene
 var _notebook_available: bool = false
 @onready var _notebook: Control = $NotebookLayer/NotebookMenu
@@ -17,6 +19,8 @@ func _ready() -> void:
 	title_scene.start_game_pressed.connect(_on_start_game_pressed)
 	title_scene.exit_game_pressed.connect(_on_exit_game_pressed)
 	SceneRouter.fast_go_to(title_scene)
+
+	_notebook.close_button_pressed.connect(_toggle_notebook)
 
 
 func _on_start_game_pressed() -> void:
@@ -31,10 +35,12 @@ func _on_exit_game_pressed() -> void:
 	get_tree().quit()
 
 func _on_scene_opened(scene: Node) -> void:
-	if scene.scene_file_path == CITY_SCENE.resource_path:
-		_notebook_available = scene.scene_file_path == CITY_SCENE.resource_path
+	_notebook_available = scene.scene_file_path == CITY_SCENE.resource_path
+
+	if scene.scene_file_path == CITY_SCENE.resource_path:		
 		var city_scene: WalkableCityScene = scene as WalkableCityScene
 		city_scene.notebook_button_pressed.connect(_toggle_notebook)
+		city_scene.enter_location.connect(_on_enter_location)
 
 func _on_history_scene_closed() -> void:
 	var city_scene: Node = CITY_SCENE.instantiate()
@@ -52,3 +58,17 @@ func _toggle_notebook() -> bool:
 	_notebook.visible = not _notebook.visible
 	get_tree().paused = _notebook.visible
 	return true
+
+func _on_enter_location(location: GameData.Location, exit_marker: Marker2D) -> void:
+	var location_scene: Node = _get_scene_by_location(location)
+	if location_scene == null:
+		return
+
+	SceneRouter.go_to(location_scene)
+
+func _get_scene_by_location(location: GameData.Location) -> Node:
+	match location:
+		GameData.Location.MUSEUM:
+			return MUSEUM_INITIAL_DIALOG_SCENE.instantiate()
+		_:
+			return null
