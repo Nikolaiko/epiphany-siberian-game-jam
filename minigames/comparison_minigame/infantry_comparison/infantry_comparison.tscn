@@ -1,5 +1,10 @@
 [gd_scene format=3 uid="uid://cucdhoispjjjb"]
 
+[ext_resource type="Texture2D" uid="uid://cfmpn8501nc2k" path="res://assets/art/backgrounds/bg_museum_infantry_comparison.png" id="1_arm6r"]
+[ext_resource type="Script" uid="uid://dhq5ynf3wehbi" path="res://minigames/comparison_minigame/infantry_comparison/infantry_comparison.gd" id="1_eoq6w"]
+[ext_resource type="PackedScene" uid="uid://bo3xdral70lyp" path="res://minigames/comparison_minigame/infantry_comparison/subviews/compare_region.tscn" id="2_eoq6w"]
+[ext_resource type="Texture2D" uid="uid://bi18a8eqvqec1" path="res://assets/art/ui/infantry_comparison/ui_comparison_magnifier.png" id="4_u4c32"]
+
 [node name="InfantryComparison" type="Control" unique_id=1456344318]
 layout_mode = 3
 anchors_preset = 15
@@ -7,6 +12,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_eoq6w")
 
 [node name="BackgroundContainer" type="MarginContainer" parent="." unique_id=807079391]
 layout_mode = 0
@@ -15,3 +21,112 @@ offset_bottom = 40.0
 
 [node name="TextureRect" type="TextureRect" parent="BackgroundContainer" unique_id=1350361645]
 layout_mode = 2
+texture = ExtResource("1_arm6r")
+
+[node name="HitTargets" type="Control" parent="." unique_id=947650475]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Knight" type="Control" parent="HitTargets" unique_id=148949597]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Helmet" parent="HitTargets/Knight" unique_id=1230273237 instance=ExtResource("2_eoq6w")]
+layout_mode = 1
+offset_left = 148.0
+offset_top = 71.0
+offset_right = -445.0
+offset_bottom = -242.0
+region_name = 1
+
+[node name="Body Left" parent="HitTargets/Knight" unique_id=91867569 instance=ExtResource("2_eoq6w")]
+layout_mode = 1
+offset_left = 192.0
+offset_top = 132.0
+offset_right = -429.0
+offset_bottom = -185.0
+
+[node name="Body Right" parent="HitTargets/Knight" unique_id=1474149975 instance=ExtResource("2_eoq6w")]
+layout_mode = 1
+offset_left = 122.0
+offset_top = 132.0
+offset_right = -491.0
+offset_bottom = -185.0
+
+[node name="Body Bottom" parent="HitTargets/Knight" unique_id=1842656588 instance=ExtResource("2_eoq6w")]
+layout_mode = 1
+offset_left = 138.0
+offset_top = 227.0
+offset_right = -442.0
+offset_bottom = -90.0
+
+[node name="Novgorod" type="Control" parent="HitTargets" unique_id=161078195]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Helmet" parent="HitTargets/Novgorod" unique_id=1770942487 instance=ExtResource("2_eoq6w")]
+layout_mode = 1
+offset_left = 449.0
+offset_top = 67.0
+offset_right = -146.0
+offset_bottom = -236.0
+region_name = 1
+
+[node name="Body Middle" parent="HitTargets/Novgorod" unique_id=86197360 instance=ExtResource("2_eoq6w")]
+layout_mode = 1
+offset_left = 427.0
+offset_top = 128.0
+offset_right = -125.0
+offset_bottom = -189.0
+
+[node name="Body Bottom" parent="HitTargets/Novgorod" unique_id=571022196 instance=ExtResource("2_eoq6w")]
+layout_mode = 1
+offset_left = 460.0
+offset_top = 175.0
+offset_right = -125.0
+offset_bottom = -142.0
+
+[node name="Lens" type="Control" parent="HitTargets" unique_id=1530103375]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="HelmetLens" type="TextureButton" parent="HitTargets/Lens" unique_id=1090065252]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 208.0
+offset_top = 79.0
+offset_right = 240.0
+offset_bottom = 111.0
+texture_normal = ExtResource("4_u4c32")
+stretch_mode = 3
+
+[node name="BodyLens" type="TextureButton" parent="HitTargets/Lens" unique_id=1941617963]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 390.0
+offset_top = 137.0
+offset_right = 422.0
+offset_bottom = 169.0
+texture_normal = ExtResource("4_u4c32")
+stretch_mode = 3

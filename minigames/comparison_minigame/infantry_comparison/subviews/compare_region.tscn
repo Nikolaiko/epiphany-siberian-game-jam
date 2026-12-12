@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bo3xdral70lyp"]
+
+[ext_resource type="Script" uid="uid://cych5xnstpybx" path="res://minigames/comparison_minigame/infantry_comparison/subviews/compare_region.gd" id="1_21a56"]
+[ext_resource type="Texture2D" uid="uid://yw37w7slq0dy" path="res://assets/art/ui/infantry_comparison/ui_comparison_selection.png" id="1_hmaad"]
+
+[node name="CompareRegion" type="Button" unique_id=1230273237]
+self_modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_21a56")
+
+[node name="BorderRectangle" type="NinePatchRect" parent="." unique_id=662924931]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_hmaad")
+draw_center = false
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12

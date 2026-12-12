@@ -49,3 +49,15 @@
 - Исходники: `art/ui/notebook/source/`; пример сборки и обзор набора:
   `art/ui/notebook/preview/`. Превью содержат демонстрационные подписи и не
   предназначены для использования как игровые текстуры.
+
+## Сравнение доспехов в музее — 5 декабря 2026
+
+- [Фон с витринами](art/backgrounds/bg_museum_infantry_comparison.png) создан OpenAI image_gen по образцам кофейни и интерфейса блокнота. Запрос описывал музейные реконструкции рыцаря Ливонского ордена и новгородского воина в двух витринах. Исходник — [изображение генерации](../generated_images/exec-81aa77c9-9790-4a6e-8fe4-e9d332d707fa.png).
+- Фон уменьшен до 640×360 и приведён к палитре Resurrect 64 (Kerrie Lake) без дизеринга. [Текстуры интерфейса](art/ui/infantry_comparison/) отрисованы в Core Graphics. Надписи добавлены в [макете](../docs/mockups/museum/armor-comparison.png) через Core Text шрифтом MrPixel.
+
+### Экраны осмотра снаряжения и их интерфейс
+
+- [Фон сравнения шлемов](art/backgrounds/bg_museum_helmet_comparison.png) создан встроенным OpenAI image_gen по [макету двух витрин](../docs/mockups/museum/armor-comparison.png). Новгородский шлем показан на деревянной подставке с открытым лицом. Сохранены [макет с описаниями](../docs/mockups/museum/helmet-comparison.png) и [макет без нижних табличек](../docs/mockups/museum/helmet-comparison-no-captions.png).
+- [Фон сравнения защиты корпуса](art/backgrounds/bg_museum_body_armor_comparison.png) создан встроенным OpenAI image_gen по экрану со шлемами. В левой витрине длинная кольчуга рыцаря, в правой — возможный вариант снаряжения дружинника с наручами и пластинчатой защитой корпуса.
+- Цвета Resurrect 64 (Kerrie Lake) использованы как ориентир при генерации фонов. Фоны и макеты уменьшены до 640×360 через `sips`.
+- [Кнопка возврата в обычном состоянии](art/ui/infantry_comparison/ui_comparison_back_normal.png), [при наведении](art/ui/infantry_comparison/ui_comparison_back_hover.png) и [при нажатии](art/ui/infantry_comparison/ui_comparison_back_pressed.png), а также [лупа](art/ui/infantry_comparison/ui_comparison_magnifier.png) отрисованы попиксельно через Python в палитре Resurrect 64. Кнопки — 88×26, лупа — 32×32. Все текстуры сохранены в PNG с прозрачностью.

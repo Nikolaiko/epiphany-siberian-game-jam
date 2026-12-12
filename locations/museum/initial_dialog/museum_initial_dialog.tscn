@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://4hcak7vn77as"]
 
 [ext_resource type="Script" uid="uid://b4017s30i82xg" path="res://locations/museum/initial_dialog/museum_initial_dialog.gd" id="1_2ixhl"]
-[ext_resource type="Texture2D" uid="uid://ceq1508v5ia6l" path="res://assets/art/backgrounds/bg_museum_background.png" id="2_2ixhl"]
+[ext_resource type="Texture2D" uid="uid://bqaco76ja4fks" path="res://assets/art/backgrounds/bg_museum_entrance.png" id="2_2ixhl"]
 [ext_resource type="Script" uid="uid://g32um0mltv5d" path="res://addons/dialogue_manager/nodes/dialogue_label/dialogue_label.gd" id="3_bng5v"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dialog"]
