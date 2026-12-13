@@ -5,7 +5,10 @@ signal region_selected(region_name: RegionType)
 
 enum RegionType {
     BODY,
-    HELMET
+    HELMET,
+    SHIELD,
+    SPEAR,
+    SURCOAT
 }
 
 @export var region_name: RegionType

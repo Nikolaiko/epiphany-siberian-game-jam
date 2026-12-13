@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://d2d5o4rvqosnt"
+path="res://.godot/imported/infantry_details.dialogue-e497b514ec61b09799931cd3f6d4fc72.tres"
+
+[deps]
+
+source_file="res://data/dialoges/infantry_details.dialogue"
+dest_files=["res://.godot/imported/infantry_details.dialogue-e497b514ec61b09799931cd3f6d4fc72.tres"]
+
+[params]
+
+defaults=true

@@ -3,9 +3,16 @@
 [ext_resource type="Texture2D" uid="uid://cfmpn8501nc2k" path="res://assets/art/backgrounds/bg_museum_infantry_comparison.png" id="1_arm6r"]
 [ext_resource type="Script" uid="uid://dhq5ynf3wehbi" path="res://minigames/comparison_minigame/infantry_comparison/infantry_comparison.gd" id="1_eoq6w"]
 [ext_resource type="PackedScene" uid="uid://bo3xdral70lyp" path="res://minigames/comparison_minigame/infantry_comparison/subviews/compare_region.tscn" id="2_eoq6w"]
+[ext_resource type="FontFile" uid="uid://bglj5ubpul8ap" path="res://assets/fonts/MrPixel.ttf" id="3_dm5jy"]
 [ext_resource type="Texture2D" uid="uid://bi18a8eqvqec1" path="res://assets/art/ui/infantry_comparison/ui_comparison_magnifier.png" id="4_u4c32"]
+[ext_resource type="PackedScene" uid="uid://dj7yitiummji3" path="res://minigames/comparison_minigame/infantry_details/infantry_details_scene.tscn" id="5_4enm3"]
+[ext_resource type="Texture2D" uid="uid://bydqf71jqaxyv" path="res://assets/art/ui/infantry_comparison/ui_comparison_header_rule.png" id="6_rule"]
+[ext_resource type="Texture2D" uid="uid://08wjr1utpuw6" path="res://assets/art/ui/infantry_comparison/ui_comparison_progress_empty.png" id="7_empty"]
+[ext_resource type="Texture2D" uid="uid://bic8gojacdlms" path="res://assets/art/ui/infantry_comparison/ui_comparison_placard.png" id="8_placard"]
+[ext_resource type="Texture2D" uid="uid://c346tsydaoesl" path="res://assets/art/ui/infantry_comparison/ui_comparison_placard_header.png" id="9_caption"]
 
 [node name="InfantryComparison" type="Control" unique_id=1456344318]
+texture_filter = 1
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -22,6 +29,92 @@ offset_bottom = 40.0
 [node name="TextureRect" type="TextureRect" parent="BackgroundContainer" unique_id=1350361645]
 layout_mode = 2
 texture = ExtResource("1_arm6r")
+
+[node name="Header" type="Control" parent="." unique_id=531011042]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Title" type="Label" parent="Header" unique_id=1338765906]
+layout_mode = 0
+offset_left = 58.0
+offset_right = 463.0
+offset_bottom = 33.0
+theme_override_colors/font_color = Color(0.99215686, 0.79607844, 0.6901961, 1)
+theme_override_fonts/font = ExtResource("3_dm5jy")
+theme_override_font_sizes/font_size = 20
+text = "СРАВНЕНИЕ ДОСПЕХОВ"
+
+[node name="Subtitle" type="Label" parent="Header" unique_id=216582591]
+layout_mode = 0
+offset_left = 58.0
+offset_top = 24.0
+offset_right = 463.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(0.78039217, 0.8627451, 0.8156863, 1)
+theme_override_fonts/font = ExtResource("3_dm5jy")
+theme_override_font_sizes/font_size = 14
+text = "Нажми на деталь в любой витрине"
+
+[node name="ProgressCount" type="Label" parent="Header" unique_id=1635436632]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 473.0
+offset_top = 9.0
+offset_right = 595.0
+offset_bottom = 29.0
+theme_override_colors/font_color = Color(0.99215686, 0.79607844, 0.6901961, 1)
+theme_override_fonts/font = ExtResource("3_dm5jy")
+theme_override_font_sizes/font_size = 12
+text = "ОСМОТРЕНО 0/5"
+
+[node name="Rule" type="TextureRect" parent="Header" unique_id=1827570219]
+layout_mode = 0
+offset_left = 58.0
+offset_top = 49.0
+offset_right = 582.0
+offset_bottom = 50.0
+mouse_filter = 2
+texture = ExtResource("6_rule")
+
+[node name="Progress" type="HBoxContainer" parent="Header" unique_id=790918315]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 473.0
+offset_top = 31.0
+offset_right = 583.0
+offset_bottom = 37.0
+mouse_filter = 2
+theme_override_constants/separation = 5
+
+[node name="Segment1" type="TextureRect" parent="Header/Progress" unique_id=213154675]
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("7_empty")
+
+[node name="Segment2" type="TextureRect" parent="Header/Progress" unique_id=643407389]
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("7_empty")
+
+[node name="Segment3" type="TextureRect" parent="Header/Progress" unique_id=1536140254]
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("7_empty")
+
+[node name="Segment4" type="TextureRect" parent="Header/Progress" unique_id=1237506423]
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("7_empty")
+
+[node name="Segment5" type="TextureRect" parent="Header/Progress" unique_id=1972412691]
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("7_empty")
 
 [node name="HitTargets" type="Control" parent="." unique_id=947650475]
 layout_mode = 1
@@ -48,6 +141,14 @@ offset_right = -445.0
 offset_bottom = -242.0
 region_name = 1
 
+[node name="Surcoat" parent="HitTargets/Knight" unique_id=1651338613 instance=ExtResource("2_eoq6w")]
+layout_mode = 1
+offset_left = 141.0
+offset_top = 118.0
+offset_right = -448.0
+offset_bottom = -133.0
+region_name = 4
+
 [node name="Body Left" parent="HitTargets/Knight" unique_id=91867569 instance=ExtResource("2_eoq6w")]
 layout_mode = 1
 offset_left = 192.0
@@ -68,6 +169,22 @@ offset_left = 138.0
 offset_top = 227.0
 offset_right = -442.0
 offset_bottom = -90.0
+
+[node name="Shield" parent="HitTargets/Knight" unique_id=1815222047 instance=ExtResource("2_eoq6w")]
+layout_mode = 1
+offset_left = 181.0
+offset_top = 177.0
+offset_right = -412.0
+offset_bottom = -91.0
+region_name = 2
+
+[node name="Spear" parent="HitTargets/Knight" unique_id=400388806 instance=ExtResource("2_eoq6w")]
+layout_mode = 1
+offset_left = 110.0
+offset_top = 68.0
+offset_right = -506.0
+offset_bottom = -88.0
+region_name = 3
 
 [node name="Novgorod" type="Control" parent="HitTargets" unique_id=161078195]
 layout_mode = 1
@@ -100,6 +217,22 @@ offset_top = 175.0
 offset_right = -125.0
 offset_bottom = -142.0
 
+[node name="Shield" parent="HitTargets/Novgorod" unique_id=577934143 instance=ExtResource("2_eoq6w")]
+layout_mode = 1
+offset_left = 413.0
+offset_top = 171.0
+offset_right = -182.0
+offset_bottom = -88.0
+region_name = 2
+
+[node name="Spear" parent="HitTargets/Novgorod" unique_id=905558628 instance=ExtResource("2_eoq6w")]
+layout_mode = 1
+offset_left = 514.0
+offset_top = 68.0
+offset_right = -102.0
+offset_bottom = -88.0
+region_name = 3
+
 [node name="Lens" type="Control" parent="HitTargets" unique_id=1530103375]
 layout_mode = 1
 anchors_preset = 15
@@ -130,3 +263,116 @@ offset_right = 422.0
 offset_bottom = 169.0
 texture_normal = ExtResource("4_u4c32")
 stretch_mode = 3
+
+[node name="ShieldLens" type="TextureButton" parent="HitTargets/Lens" unique_id=930352626]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 233.0
+offset_top = 199.0
+offset_right = 265.0
+offset_bottom = 231.0
+texture_normal = ExtResource("4_u4c32")
+stretch_mode = 3
+
+[node name="SpearLens" type="TextureButton" parent="HitTargets/Lens" unique_id=177188229]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 74.0
+offset_top = 92.0
+offset_right = 106.0
+offset_bottom = 124.0
+texture_normal = ExtResource("4_u4c32")
+stretch_mode = 3
+
+[node name="SurcoatLens" type="TextureButton" parent="HitTargets/Lens" unique_id=1751167201]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 218.0
+offset_top = 124.0
+offset_right = 250.0
+offset_bottom = 156.0
+texture_normal = ExtResource("4_u4c32")
+stretch_mode = 3
+
+[node name="Placards" type="Control" parent="." unique_id=2095181223]
+layout_mode = 0
+offset_left = 58.0
+offset_top = 295.0
+offset_right = 584.0
+offset_bottom = 319.0
+mouse_filter = 2
+
+[node name="KnightPlacard" type="NinePatchRect" parent="Placards" unique_id=1510089357]
+layout_mode = 0
+offset_right = 224.0
+offset_bottom = 24.0
+mouse_filter = 2
+texture = ExtResource("8_placard")
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 8
+patch_margin_bottom = 8
+
+[node name="Header" type="NinePatchRect" parent="Placards/KnightPlacard" unique_id=774365220]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = 220.0
+offset_bottom = 20.0
+mouse_filter = 2
+texture = ExtResource("9_caption")
+patch_margin_left = 8
+patch_margin_right = 8
+
+[node name="Title" type="Label" parent="Placards/KnightPlacard" unique_id=1800104534]
+layout_mode = 0
+offset_left = 10.0
+offset_top = -1.0
+offset_right = 218.0
+offset_bottom = 19.0
+theme_override_colors/font_color = Color(0.78039217, 0.8627451, 0.8156863, 1)
+theme_override_fonts/font = ExtResource("3_dm5jy")
+theme_override_font_sizes/font_size = 12
+text = "Рыцарь Ливонского ордена"
+
+[node name="NovgorodPlacard" type="NinePatchRect" parent="Placards" unique_id=1313829880]
+layout_mode = 0
+offset_left = 302.0
+offset_right = 526.0
+offset_bottom = 24.0
+mouse_filter = 2
+texture = ExtResource("8_placard")
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 8
+patch_margin_bottom = 8
+
+[node name="Header" type="NinePatchRect" parent="Placards/NovgorodPlacard" unique_id=1653217234]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = 220.0
+offset_bottom = 20.0
+mouse_filter = 2
+texture = ExtResource("9_caption")
+patch_margin_left = 8
+patch_margin_right = 8
+
+[node name="Title" type="Label" parent="Placards/NovgorodPlacard" unique_id=699406705]
+layout_mode = 0
+offset_left = 10.0
+offset_top = -1.0
+offset_right = 218.0
+offset_bottom = 19.0
+theme_override_colors/font_color = Color(0.78039217, 0.8627451, 0.8156863, 1)
+theme_override_fonts/font = ExtResource("3_dm5jy")
+theme_override_font_sizes/font_size = 12
+text = "Новгородский воин"
+
+[node name="InfantryDetailsScene" parent="." unique_id=1163208592 instance=ExtResource("5_4enm3")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
