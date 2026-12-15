@@ -59,7 +59,7 @@ func _toggle_notebook() -> bool:
 	get_tree().paused = _notebook.visible
 	return true
 
-func _on_enter_location(location: GameData.Location, exit_marker: Marker2D) -> void:
+func _on_enter_location(location: GameData.Location) -> void:
 	var location_scene: Node = _get_scene_by_location(location)
 	if location_scene == null:
 		return
