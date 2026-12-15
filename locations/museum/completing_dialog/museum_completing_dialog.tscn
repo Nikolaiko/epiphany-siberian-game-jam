@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cnh1mnid8l27j"]
+
+[ext_resource type="PackedScene" uid="uid://ch7nmqi4db66m" path="res://ui/dialog_scene/dialog_scene.tscn" id="1_dialog"]
+[ext_resource type="Resource" uid="uid://b5fh6hrtmyg6p" path="res://data/dialoges/museum_completing.dialogue" id="2_completing"]
+[ext_resource type="Resource" uid="uid://ck878q6wupk4u" path="res://locations/museum/museum_dialog_visuals.tres" id="3_visuals"]
+
+[node name="MuseumCompletingDialog" instance=ExtResource("1_dialog")]
+dialogue_resource = ExtResource("2_completing")
+visuals = ExtResource("3_visuals")

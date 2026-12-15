@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://b5fh6hrtmyg6p"
+path="res://.godot/imported/museum_completing.dialogue-8471ed988b7545212933ced46b1fbf75.tres"
+
+[deps]
+
+source_file="res://data/dialoges/museum_completing.dialogue"
+dest_files=["res://.godot/imported/museum_completing.dialogue-8471ed988b7545212933ced46b1fbf75.tres"]
+
+[params]
+
+defaults=true
