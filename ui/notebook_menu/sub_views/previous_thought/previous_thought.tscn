@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://bhc1qjmt8n22t"]
+
+[ext_resource type="Script" uid="uid://2ioxgno2ejsm" path="res://ui/notebook_menu/sub_views/previous_thought/previous_thought.gd" id="1_script"]
+[ext_resource type="StyleBox" path="res://assets/art/ui/notebook/panels/ui_epiphany_panel.tres" id="2_paper"]
+[ext_resource type="Texture2D" uid="uid://b0noorup2oov" path="res://assets/art/portraits/portrait_student_calm.png" id="3_student"]
+[ext_resource type="Texture2D" uid="uid://bjcmxw7slfgtf" path="res://assets/art/ui/notebook/icons/icon_notebook_unchecked.png" id="4_question"]
+[ext_resource type="Texture2D" uid="uid://xbrinnpwl1xr" path="res://assets/art/ui/notebook/buttons/ui_notebook_close_normal.png" id="5_close"]
+[ext_resource type="Texture2D" uid="uid://c77ygvxdd6er" path="res://assets/art/ui/notebook/buttons/ui_notebook_close_pressed.png" id="6_close"]
+[ext_resource type="Texture2D" uid="uid://bs2g7bgtmynec" path="res://assets/art/ui/notebook/buttons/ui_notebook_close_hover.png" id="7_close"]
+[ext_resource type="Texture2D" uid="uid://bp3xbp24hanw5" path="res://assets/art/ui/notebook/buttons/ui_notebook_close_focus.png" id="8_close"]
+[ext_resource type="Texture2D" uid="uid://gn0tnimjksfi" path="res://assets/art/ui/notebook/buttons/ui_notebook_action_normal.png" id="9_back"]
+[ext_resource type="Texture2D" uid="uid://couok373kxt71" path="res://assets/art/ui/notebook/buttons/ui_notebook_action_pressed.png" id="10_back"]
+[ext_resource type="Texture2D" uid="uid://b2vlsb6n16oss" path="res://assets/art/ui/notebook/buttons/ui_notebook_action_hover.png" id="11_back"]
+[ext_resource type="Texture2D" uid="uid://cdk585bex6m01" path="res://assets/art/ui/notebook/buttons/ui_notebook_action_focus.png" id="12_focus"]
+
+[node name="PreviousThought" type="ColorRect"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.18039216, 0.13333334, 0.18431373, 0.6509804)
+script = ExtResource("1_script")
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Paper" type="PanelContainer" parent="Center"]
+custom_minimum_size = Vector2(452, 0)
+layout_mode = 2
+mouse_filter = 0
+theme_override_styles/panel = ExtResource("2_paper")
+
+[node name="Content" type="VBoxContainer" parent="Center/Paper"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="HBoxContainer" parent="Center/Paper/Content"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Center/Paper/Content/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.08627451, 0.3529412, 0.29803923, 1)
+theme_override_font_sizes/font_size = 14
+text = "Как я раньше думал"
+
+[node name="CloseButton" type="TextureButton" parent="Center/Paper/Content/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = ExtResource("5_close")
+texture_pressed = ExtResource("6_close")
+texture_hover = ExtResource("7_close")
+texture_focused = ExtResource("8_close")
+
+[node name="Rule" type="ColorRect" parent="Center/Paper/Content"]
+custom_minimum_size = Vector2(0, 1)
+layout_mode = 2
+color = Color(0.67058825, 0.5803922, 0.47843137, 1)
+
+[node name="Body" type="HBoxContainer" parent="Center/Paper/Content"]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Student" type="TextureRect" parent="Center/Paper/Content/Body"]
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("3_student")
+
+[node name="Thought" type="VBoxContainer" parent="Center/Paper/Content/Body"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/separation = 6
+
+[node name="Caption" type="HBoxContainer" parent="Center/Paper/Content/Body/Thought"]
+layout_mode = 2
+
+[node name="Question" type="TextureRect" parent="Center/Paper/Content/Body/Thought/Caption"]
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("4_question")
+
+[node name="Topic" type="Label" parent="Center/Paper/Content/Body/Thought/Caption"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.61960787, 0.27058825, 0.22352941, 1)
+
+[node name="ThoughtText" type="Label" parent="Center/Paper/Content/Body/Thought"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.29803923, 0.24313726, 0.14117648, 1)
+autowrap_mode = 3
+
+[node name="ReturnButton" type="TextureButton" parent="Center/Paper/Content"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("9_back")
+texture_pressed = ExtResource("10_back")
+texture_hover = ExtResource("11_back")
+texture_focused = ExtResource("12_focus")
+
+[node name="Label" type="Label" parent="Center/Paper/Content/ReturnButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.29803923, 0.24313726, 0.14117648, 1)
+theme_override_font_sizes/font_size = 11
+text = "Вернуться к факту"
+horizontal_alignment = 1
+vertical_alignment = 1

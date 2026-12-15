@@ -50,6 +50,10 @@
   `art/ui/notebook/preview/`. Превью содержат демонстрационные подписи и не
   предназначены для использования как игровые текстуры.
 
+## Окно «Как я раньше думал» — 15 декабря 2026
+
+[Сцена Godot](../ui/notebook_menu/sub_views/previous_thought/previous_thought.tscn) использует [портрет студента](art/portraits/portrait_student_calm.png) из [стайл-теста](art/style-test/CREDITS.md) и графику [блокнота](art/ui/notebook/) от 21 ноября. Из набора взяты бумажная панель `ui_epiphany_panel`, значок `icon_notebook_unchecked` и кнопки `ui_notebook_close` и `ui_notebook_action`. Текст из [карточек](../data/cards/) выводится шрифтом MrPixel. Цвета взяты из палитры Resurrect 64 (Kerrie Lake). Новые изображения для окна не создавались.
+
 ## Сравнение доспехов в музее — 5 декабря 2026
 
 - [Фон с витринами](art/backgrounds/bg_museum_infantry_comparison.png) создан OpenAI image_gen по образцам кофейни и интерфейса блокнота. Запрос описывал музейные реконструкции рыцаря Ливонского ордена и новгородского воина в двух витринах. Исходник — [изображение генерации](../generated_images/exec-81aa77c9-9790-4a6e-8fe4-e9d332d707fa.png).

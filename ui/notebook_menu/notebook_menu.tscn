@@ -15,6 +15,8 @@
 [ext_resource type="Texture2D" uid="uid://couok373kxt71" path="res://assets/art/ui/notebook/buttons/ui_notebook_action_pressed.png" id="16_vd4vr"]
 [ext_resource type="Texture2D" uid="uid://b2vlsb6n16oss" path="res://assets/art/ui/notebook/buttons/ui_notebook_action_hover.png" id="17_qpnay"]
 [ext_resource type="Texture2D" uid="uid://c60krp0ypwvi3" path="res://assets/art/ui/notebook/buttons/ui_notebook_action_disabled.png" id="18_ffqqt"]
+[ext_resource type="Texture2D" uid="uid://cdk585bex6m01" path="res://assets/art/ui/notebook/buttons/ui_notebook_action_focus.png" id="19_focus"]
+[ext_resource type="PackedScene" uid="uid://bhc1qjmt8n22t" path="res://ui/notebook_menu/sub_views/previous_thought/previous_thought.tscn" id="20_thought"]
 
 [sub_resource type="Theme" id="Theme_xgabe"]
 default_font = ExtResource("1_no81u")
@@ -93,6 +95,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="ScrollContainer" type="ScrollContainer" parent="Book/CardDetail" unique_id=1692400001]
+unique_name_in_owner = true
 layout_mode = 0
 offset_left = 213.0
 offset_top = 100.0
@@ -113,6 +116,7 @@ autowrap_mode = 3
 
 [node name="SourcePanel" type="PanelContainer" parent="Book/CardDetail/ScrollContainer/VBoxContainer" unique_id=1406903875]
 unique_name_in_owner = true
+visible = false
 layout_mode = 2
 mouse_filter = 1
 theme_override_styles/panel = ExtResource("14_msold")
@@ -123,15 +127,18 @@ layout_mode = 2
 [node name="SourceTitle" type="Label" parent="Book/CardDetail/ScrollContainer/VBoxContainer/SourcePanel/VBoxContainer" unique_id=506762746]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.29803923, 0.24313726, 0.14117648, 1)
+text = "Источник"
 autowrap_mode = 3
 
 [node name="SourceText" type="Label" parent="Book/CardDetail/ScrollContainer/VBoxContainer/SourcePanel/VBoxContainer" unique_id=1348376253]
+unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.29803923, 0.24313726, 0.14117648, 1)
 autowrap_mode = 3
 
 [node name="PreviousButton" type="TextureButton" parent="Book/CardDetail" unique_id=13291137]
 unique_name_in_owner = true
+visible = false
 layout_mode = 0
 offset_left = 213.0
 offset_top = 252.0
@@ -141,6 +148,7 @@ texture_normal = ExtResource("15_o2uf8")
 texture_pressed = ExtResource("16_vd4vr")
 texture_hover = ExtResource("17_qpnay")
 texture_disabled = ExtResource("18_ffqqt")
+texture_focused = ExtResource("19_focus")
 
 [node name="Label" type="Label" parent="Book/CardDetail/PreviousButton" unique_id=1414392404]
 layout_mode = 1
@@ -294,3 +302,8 @@ offset_bottom = 273.0
 theme_override_colors/font_color = Color(0.29803923, 0.24313726, 0.14117648, 1)
 theme_override_font_sizes/font_size = 11
 text = "Ледовое Побоище / 1242"
+
+[node name="PreviousThought" parent="." instance=ExtResource("20_thought")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
