@@ -1,0 +1,242 @@
+[gd_scene format=3 uid="uid://bltu3wbwjhhws"]
+
+[ext_resource type="Texture2D" uid="uid://cimhonkuvjpkv" path="res://assets/art/ui/notebook/ui_notebook_open.png" id="1_dp488"]
+[ext_resource type="FontFile" uid="uid://bglj5ubpul8ap" path="res://assets/fonts/MrPixel.ttf" id="2_nf8oa"]
+[ext_resource type="Script" uid="uid://dod46ujgc6dgv" path="res://ui/notepad/notebook_menu.gd" id="2_t52ks"]
+[ext_resource type="Texture2D" uid="uid://xbrinnpwl1xr" path="res://assets/art/ui/notebook/buttons/ui_notebook_close_normal.png" id="3_close"]
+[ext_resource type="Texture2D" uid="uid://c77ygvxdd6er" path="res://assets/art/ui/notebook/buttons/ui_notebook_close_pressed.png" id="4_close"]
+[ext_resource type="Texture2D" uid="uid://bs2g7bgtmynec" path="res://assets/art/ui/notebook/buttons/ui_notebook_close_hover.png" id="5_close"]
+[ext_resource type="Texture2D" uid="uid://bsuxof2g2r21f" path="res://assets/art/ui/notebook/buttons/ui_notebook_close_disabled.png" id="6_close"]
+[ext_resource type="Texture2D" uid="uid://bp3xbp24hanw5" path="res://assets/art/ui/notebook/buttons/ui_notebook_close_focus.png" id="7_close"]
+[ext_resource type="StyleBox" path="res://assets/art/ui/notebook/panels/ui_notebook_source.tres" id="8_source"]
+[ext_resource type="Texture2D" uid="uid://gn0tnimjksfi" path="res://assets/art/ui/notebook/buttons/ui_notebook_action_normal.png" id="9_action"]
+[ext_resource type="Texture2D" uid="uid://couok373kxt71" path="res://assets/art/ui/notebook/buttons/ui_notebook_action_pressed.png" id="10_action"]
+[ext_resource type="Texture2D" uid="uid://b2vlsb6n16oss" path="res://assets/art/ui/notebook/buttons/ui_notebook_action_hover.png" id="11_action"]
+[ext_resource type="Texture2D" uid="uid://c60krp0ypwvi3" path="res://assets/art/ui/notebook/buttons/ui_notebook_action_disabled.png" id="12_action"]
+[ext_resource type="Texture2D" uid="uid://cdk585bex6m01" path="res://assets/art/ui/notebook/buttons/ui_notebook_action_focus.png" id="13_action"]
+
+[sub_resource type="FontVariation" id="FontVariation_paper"]
+base_font = ExtResource("2_nf8oa")
+spacing_top = -2
+spacing_bottom = -2
+
+[sub_resource type="Theme" id="Theme_notebook"]
+default_font = SubResource("FontVariation_paper")
+default_font_size = 10
+Label/colors/font_color = Color(0.298039, 0.243137, 0.141176, 1)
+Label/constants/line_spacing = 0
+
+[node name="NotepadMenu" type="Control" unique_id=188250639]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_notebook")
+script = ExtResource("2_t52ks")
+
+[node name="Dimmer" type="ColorRect" parent="." unique_id=1333630019]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.18039216, 0.13333334, 0.18431373, 0.65)
+
+[node name="Book" type="Control" parent="." unique_id=482836165]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -240.0
+offset_top = -150.0
+offset_right = 240.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="TextureRect" parent="Book" unique_id=600224897]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_dp488")
+stretch_mode = 4
+
+[node name="Title" type="Label" parent="Book" unique_id=1966773487]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 12.0
+offset_right = 262.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.780392, 0.862745, 0.815686, 1)
+theme_override_font_sizes/font_size = 12
+text = "Блокнот доклада"
+vertical_alignment = 1
+
+[node name="CloseButton" type="TextureButton" parent="Book" unique_id=2117516954]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 448.0
+offset_top = 10.0
+offset_right = 472.0
+offset_bottom = 34.0
+texture_normal = ExtResource("3_close")
+texture_pressed = ExtResource("4_close")
+texture_hover = ExtResource("5_close")
+texture_disabled = ExtResource("6_close")
+texture_focused = ExtResource("7_close")
+
+[node name="ListTitle" type="Label" parent="Book" unique_id=2043425221]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 40.0
+offset_right = 146.0
+offset_bottom = 54.0
+text = "Мои тезисы"
+vertical_alignment = 1
+
+[node name="VerifiedCount" type="Label" parent="Book" unique_id=627853934]
+layout_mode = 0
+offset_left = 151.0
+offset_top = 40.0
+offset_right = 176.0
+offset_bottom = 54.0
+theme_override_colors/font_color = Color(0.086275, 0.352941, 0.298039, 1)
+text = "3/5"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ListCaption" type="Label" parent="Book" unique_id=484250260]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 253.0
+offset_right = 178.0
+offset_bottom = 271.0
+theme_override_font_sizes/font_size = 8
+text = "Ледовое побоище / 1242"
+vertical_alignment = 1
+
+[node name="CardDetails" type="Control" parent="Book" unique_id=985441467]
+anchors_preset = 0
+offset_left = 213.0
+offset_top = 45.0
+offset_right = 454.0
+offset_bottom = 276.0
+mouse_filter = 2
+
+[node name="Status" type="Label" parent="Book/CardDetails" unique_id=1605308945]
+layout_mode = 0
+offset_right = 150.0
+offset_bottom = 14.0
+theme_override_colors/font_color = Color(0.086275, 0.352941, 0.298039, 1)
+theme_override_font_sizes/font_size = 8
+text = "К2 / Факт"
+vertical_alignment = 1
+
+[node name="Location" type="Label" parent="Book/CardDetails" unique_id=592373743]
+layout_mode = 0
+offset_left = 163.0
+offset_right = 241.0
+offset_bottom = 14.0
+theme_override_colors/font_color = Color(0.086275, 0.352941, 0.298039, 1)
+theme_override_font_sizes/font_size = 8
+text = "Музей"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Title" type="Label" parent="Book/CardDetails" unique_id=1671413159]
+layout_mode = 0
+offset_top = 22.0
+offset_right = 241.0
+offset_bottom = 42.0
+theme_override_font_sizes/font_size = 12
+text = "Тяжёлые доспехи"
+vertical_alignment = 1
+
+[node name="Divider" type="ColorRect" parent="Book/CardDetails" unique_id=1491665537]
+layout_mode = 0
+offset_top = 42.0
+offset_right = 241.0
+offset_bottom = 43.0
+mouse_filter = 2
+color = Color(0.670588, 0.580392, 0.478431, 1)
+
+[node name="Body" type="Label" parent="Book/CardDetails" unique_id=840388864]
+layout_mode = 0
+offset_top = 55.0
+offset_right = 241.0
+offset_bottom = 138.0
+text = "В 1242 году у обеих сторон кольчуга, шлем и щит. Сплошные латы появятся через 100–200 лет"
+autowrap_mode = 3
+
+[node name="SourcePanel" type="PanelContainer" parent="Book/CardDetails" unique_id=2008511548]
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 0
+offset_top = 148.0
+offset_right = 241.0
+offset_bottom = 193.0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_styles/panel = ExtResource("8_source")
+
+[node name="Content" type="VBoxContainer" parent="Book/CardDetails/SourcePanel" unique_id=114477868]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="Heading" type="Label" parent="Book/CardDetails/SourcePanel/Content" unique_id=621884144]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.086275, 0.352941, 0.298039, 1)
+theme_override_font_sizes/font_size = 8
+text = "Источник"
+
+[node name="Source" type="Label" parent="Book/CardDetails/SourcePanel/Content" unique_id=1011379520]
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "А. Н. Кирпичников, «Древнерусское оружие»."
+autowrap_mode = 3
+
+[node name="ActionButton" type="TextureButton" parent="Book/CardDetails" unique_id=1674317729]
+layout_mode = 0
+offset_top = 207.0
+offset_right = 144.0
+offset_bottom = 231.0
+texture_normal = ExtResource("9_action")
+texture_pressed = ExtResource("10_action")
+texture_hover = ExtResource("11_action")
+texture_disabled = ExtResource("12_action")
+texture_focused = ExtResource("13_action")
+
+[node name="Caption" type="Label" parent="Book/CardDetails/ActionButton" unique_id=940531296]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Как я думал раньше"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Footer" type="Label" parent="Book" unique_id=1990130641]
+layout_mode = 0
+offset_left = 366.0
+offset_top = 278.0
+offset_right = 454.0
+offset_bottom = 292.0
+theme_override_font_sizes/font_size = 8
+text = "Закрыть / Tab"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[connection signal="button_down" from="Book/CardDetails/ActionButton" to="Book/CardDetails/ActionButton/Caption" method="set_position" binds= [Vector2(0, 1)]]
+[connection signal="button_up" from="Book/CardDetails/ActionButton" to="Book/CardDetails/ActionButton/Caption" method="set_position" binds= [Vector2(0, 0)]]
