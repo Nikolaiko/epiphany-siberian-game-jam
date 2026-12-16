@@ -8,3 +8,7 @@ extends Resource
 @export_multiline var fact_text: String
 @export_multiline var source: String
 @export_multiline var location: String
+
+@export_group("Прозрение")
+@export var epiphany_title: String
+@export var epiphany_image: Texture2D

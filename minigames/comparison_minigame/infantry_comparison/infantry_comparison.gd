@@ -1,12 +1,15 @@
 class_name InfantryComparison
 extends Control
 
+const COMPLETION_DELAY: float = 0.6
 const PROGRESS_EMPTY: Texture2D = preload(
     "res://assets/art/ui/infantry_comparison/ui_comparison_progress_empty.png"
 )
 const PROGRESS_FILLED: Texture2D = preload(
     "res://assets/art/ui/infantry_comparison/ui_comparison_progress_filled.png"
 )
+
+signal comparison_finished()
 
 var _regions: Array[CompareRegion] = []
 var _lenses: Dictionary[CompareRegion.RegionType, TextureButton] = {}
@@ -81,3 +84,7 @@ func _on_details_dialog_finished(cue: String) -> void:
     for region in _regions:
         if region.region_name == region_type:
             region.disabled = true
+
+    if _lenses.is_empty():
+        await get_tree().create_timer(COMPLETION_DELAY, false).timeout
+        comparison_finished.emit()

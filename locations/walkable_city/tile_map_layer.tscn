@@ -1000,7 +1000,8 @@ theme_override_font_sizes/font_size = 12
 text = "Дом студента"
 horizontal_alignment = 1
 
-[node name="Entrance" type="Marker2D" parent="WorldObjects/StudentHome" unique_id=1473793191]
+[node name="StudentHomeEntrance" type="Marker2D" parent="WorldObjects/StudentHome" unique_id=1473793191]
+unique_name_in_owner = true
 position = Vector2(0, 24)
 
 [node name="Museum" type="Node2D" parent="WorldObjects" unique_id=1803438315]

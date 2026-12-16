@@ -6,10 +6,15 @@ const STORY_SCENE: PackedScene = preload("res://locations/history/initial_story.
 const CITY_SCENE: PackedScene = preload("res://locations/walkable_city/City.tscn")
 
 const MUSEUM_INITIAL_DIALOG_SCENE: PackedScene = preload("res://locations/museum/initial_dialog/museum_initial_dialog.tscn")
+const INFANTRY_COMPARISON_SCENE: PackedScene = preload(
+	"res://minigames/comparison_minigame/infantry_comparison/infantry_comparison.tscn"
+)
+const MUSEUM_COMPLETION_DIALOG_SCENE: PackedScene = preload("res://locations/museum/completing_dialog/museum_completing_dialog.tscn")
 
 var history_scene: StoryScene
 var _notebook_available: bool = false
 @onready var _notebook: Control = $NotebookLayer/NotebookMenu
+@onready var _epiphany: Control = $NotebookLayer/Epiphany
 
 func _ready() -> void:
 	SceneRouter.setup($SceneContainer)
@@ -30,14 +35,13 @@ func _on_start_game_pressed() -> void:
 	history_scene.story_finished.connect(_on_history_scene_closed)
 	SceneRouter.go_to(history_scene)
 
-
 func _on_exit_game_pressed() -> void:
 	get_tree().quit()
 
 func _on_scene_opened(scene: Node) -> void:
 	_notebook_available = scene.scene_file_path == CITY_SCENE.resource_path
 
-	if scene.scene_file_path == CITY_SCENE.resource_path:		
+	if _notebook_available:
 		var city_scene: WalkableCityScene = scene as WalkableCityScene
 		city_scene.notebook_button_pressed.connect(_toggle_notebook)
 		city_scene.enter_location.connect(_on_enter_location)
@@ -69,6 +73,35 @@ func _on_enter_location(location: GameData.Location) -> void:
 func _get_scene_by_location(location: GameData.Location) -> Node:
 	match location:
 		GameData.Location.MUSEUM:
-			return MUSEUM_INITIAL_DIALOG_SCENE.instantiate()
+			var dialog := MUSEUM_INITIAL_DIALOG_SCENE.instantiate() as DialogScene
+			dialog.dialog_finished.connect(_on_museum_initial_dialog_finished)
+			return dialog
 		_:
 			return null
+
+func _on_museum_initial_dialog_finished() -> void:
+	var comparison_scene: InfantryComparison = INFANTRY_COMPARISON_SCENE.instantiate() as InfantryComparison
+	comparison_scene.comparison_finished.connect(_on_museum_comparison_scene_closed)
+	SceneRouter.go_to(comparison_scene)
+
+func _on_museum_comparison_scene_closed() -> void:
+	var museum_scene: DialogScene = MUSEUM_COMPLETION_DIALOG_SCENE.instantiate() as DialogScene
+	museum_scene.dialog_finished.connect(_on_museum_completion_scene_closed)
+	SceneRouter.go_to(museum_scene)
+
+func _on_museum_completion_scene_closed() -> void:
+	GameData.visit_location(GameData.Location.MUSEUM)
+
+	var city_scene: WalkableCityScene = CITY_SCENE.instantiate() as WalkableCityScene
+	city_scene.set_return_from(GameData.Location.MUSEUM)
+	await SceneRouter.go_to(city_scene)
+
+	var card := GameData.get_card_by_id(&"k2")
+	if card == null or GameData.cards[card] == GameData.CardSide.FACT:
+		return
+
+	GameData.flip_card(card)
+	get_tree().paused = true
+	_epiphany.show_card(card)
+	await _epiphany.hidden
+	get_tree().paused = false

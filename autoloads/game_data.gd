@@ -25,7 +25,6 @@ func give_card(card: CardData) -> void:
 	cards[card] = CardSide.MYTH
 	card_given.emit(card)
 
-
 func flip_card(card: CardData) -> void:
 	if not cards.has(card):
 		return
@@ -36,14 +35,12 @@ func flip_card(card: CardData) -> void:
 		cards[card] = CardSide.MYTH
 	card_flipped.emit(card)
 
-
 func visit_location(location: Location) -> void:
 	if completed_locations.has(location):
 		return
 
 	completed_locations.append(location)
 	location_visited.emit(location)
-
 
 func reset_location(location: Location) -> void:
 	if not completed_locations.has(location):
@@ -52,7 +49,6 @@ func reset_location(location: Location) -> void:
 	completed_locations.erase(location)
 	location_reset.emit(location)
 
-
 func found_finding(finding: FoundingData) -> void:
 	if founded_findings.has(finding):
 		return
@@ -60,10 +56,16 @@ func found_finding(finding: FoundingData) -> void:
 	founded_findings.append(finding)
 	finding_founded.emit(finding)
 
-
 func reset_data() -> void:
 	cards.clear()
 	founded_findings.clear()
 	completed_locations.clear()
 
 	reset_saved_data.emit()
+
+func get_card_by_id(id: StringName) -> CardData:
+	for card: CardData in cards:
+		if card.id == id:
+			return card
+
+	return null

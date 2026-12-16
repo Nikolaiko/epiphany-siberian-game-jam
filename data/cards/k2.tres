@@ -1,14 +1,21 @@
 [gd_resource type="Resource" script_class="CardData" format=3 uid="uid://c4s4bcbtwg7u0"]
 
 [ext_resource type="Script" uid="uid://cl5iyhsddn73a" path="res://data/card_data.gd" id="1_p5c7t"]
+[ext_resource type="Texture2D" uid="uid://cg7jc7fi0fnvf" path="res://assets/art/ui/notebook/cards/epiphany-k2.png" id="2_armor"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_armor"]
+atlas = ExtResource("2_armor")
+region = Rect2(440, 159, 79, 61)
 
 [resource]
 script = ExtResource("1_p5c7t")
 id = &"k2"
 short_text = "Доспехи"
-myth_text = "У немцев были тяжёлые доспехи, а у наших — лёгкие"
+myth_text = "У немцев были тяжёлые доспехи, а у наших — лёгкие."
 previous_thought_text = "Я в музей собирался минут на пять. Слева фотка немца в тяжёлых латах, справа — нашего в лёгкой кольчуге. Кто тяжелее? Это я у группы спрошу. Для интерактива."
-fact_text = "В 1242 году у обеих сторон кольчуга, шлем и щит. Сплошные латы появятся через 100–200 лет"
+fact_text = "В 1242 году у обеих сторон кольчуга, шлем и щит. Сплошные латы появятся через 100–200 лет."
 source = "А. Н. Кирпичников, «Древнерусское оружие»"
 location = "Музей"
+epiphany_title = "Тяжёлые доспехи"
+epiphany_image = SubResource("AtlasTexture_armor")
 metadata/_custom_type_script = "uid://cl5iyhsddn73a"
