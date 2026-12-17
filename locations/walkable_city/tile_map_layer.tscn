@@ -257,6 +257,9 @@ content_margin_right = 4.0
 content_margin_bottom = 2.0
 bg_color = Color(0.24313726, 0.20784314, 0.27450982, 1)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r8f2i"]
+size = Vector2(208, 59)
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qnhaa"]
 texture = ExtResource("4_lyaf6")
 0:0/0 = 0
@@ -1032,8 +1035,15 @@ theme_override_font_sizes/font_size = 12
 text = "Музей"
 horizontal_alignment = 1
 
-[node name="Entrance" type="Marker2D" parent="WorldObjects/Museum" unique_id=1767223679]
+[node name="MuseumEntrance" type="Marker2D" parent="WorldObjects/Museum" unique_id=1767223679]
 position = Vector2(0, 24)
+
+[node name="MuseumEntranceArea" type="Area2D" parent="WorldObjects/Museum" unique_id=1175493055]
+unique_name_in_owner = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldObjects/Museum/MuseumEntranceArea" unique_id=1846818207]
+position = Vector2(1, 29)
+shape = SubResource("RectangleShape2D_r8f2i")
 
 [node name="Archive" type="Node2D" parent="WorldObjects" unique_id=2043016099]
 position = Vector2(872, 208)

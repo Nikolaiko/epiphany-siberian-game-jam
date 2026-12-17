@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DialogVisuals" format=3 uid="uid://ddwvgh1b5okvi"]
+
+[ext_resource type="Script" uid="uid://4mk4ucoam0ye" path="res://data/dialog_visuals.gd" id="1_ad0e8"]
+[ext_resource type="Texture2D" uid="uid://bqaco76ja4fks" path="res://assets/art/backgrounds/bg_museum_entrance.png" id="1_rj1xx"]
+[ext_resource type="Texture2D" uid="uid://b5qhuw0bf3dmk" path="res://assets/art/portraits/portrait_zinaida_calm.png" id="1_w8oa6"]
+[ext_resource type="Texture2D" uid="uid://dnxsrb0mbhe0k" path="res://assets/art/backgrounds/bg_museum_four_warriors.png" id="2_7lmd0"]
+[ext_resource type="Texture2D" uid="uid://b0noorup2oov" path="res://assets/art/portraits/portrait_student_calm.png" id="2_rj1xx"]
+[ext_resource type="Texture2D" uid="uid://dy23lbfbgy5g6" path="res://assets/art/portraits/portrait_student_surprised.png" id="3_7lmd0"]
+
+[resource]
+script = ExtResource("1_ad0e8")
+backgrounds = Dictionary[String, Texture2D]({
+"four_warriors": ExtResource("2_7lmd0"),
+"initial": ExtResource("1_rj1xx")
+})
+portraits = Dictionary[String, Texture2D]({
+"Зинаида Петровна": ExtResource("1_w8oa6"),
+"Студент": ExtResource("2_rj1xx"),
+"Студент:surprised": ExtResource("3_7lmd0")
+})
+metadata/_custom_type_script = "uid://4mk4ucoam0ye"

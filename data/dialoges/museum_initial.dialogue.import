@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://dkpr4fbqu0bn3"
+path="res://.godot/imported/museum_initial.dialogue-ab833383cc66e949462c88c0900b7b69.tres"
+
+[deps]
+
+source_file="res://data/dialoges/museum_initial.dialogue"
+dest_files=["res://.godot/imported/museum_initial.dialogue-ab833383cc66e949462c88c0900b7b69.tres"]
+
+[params]
+
+defaults=true

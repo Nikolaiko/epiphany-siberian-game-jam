@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://0xgd8o2b3vg7"]
+
+[ext_resource type="PackedScene" uid="uid://blajwgkrvjrce" path="res://ui/dialog_scene/dialog_scene.tscn" id="1_xdrup"]
+[ext_resource type="Resource" uid="uid://b5fh6hrtmyg6p" path="res://data/dialoges/museum_completing.dialogue" id="2_0bddi"]
+[ext_resource type="Resource" uid="uid://ddwvgh1b5okvi" path="res://data/visuals/museum_visuals.tres" id="3_peigp"]
+
+[node name="DialogScene" unique_id=55680167 instance=ExtResource("1_xdrup")]
+dialog_resource = ExtResource("2_0bddi")
+visuals = ExtResource("3_peigp")

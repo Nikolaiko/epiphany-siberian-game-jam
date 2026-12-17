@@ -16,6 +16,7 @@ script = ExtResource("1_o453v")
 [node name="TileMapLayer" parent="." unique_id=384195150 instance=ExtResource("1_4io2a")]
 
 [node name="Student" parent="." unique_id=527703516 instance=ExtResource("2_rmp05")]
+unique_name_in_owner = true
 position = Vector2(142, 241)
 
 [node name="Camera2D" type="Camera2D" parent="Student" unique_id=582969408]
