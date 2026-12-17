@@ -11,6 +11,10 @@ const INFANTRY_COMPARISON_SCENE: PackedScene = preload(
 )
 const MUSEUM_COMPLETION_DIALOG_SCENE: PackedScene = preload("res://locations/museum/completing_dialog/museum_completing_dialog.tscn")
 
+const ARCHIVE_INITIAL_DIALOG_SCENE: PackedScene = preload(
+	"res://locations/archive/initial_dialog/archive_initial_dialog.tscn"
+)
+
 var history_scene: StoryScene
 var _notebook_available: bool = false
 @onready var _notebook: Control = $NotebookLayer/NotebookMenu
@@ -76,6 +80,8 @@ func _get_scene_by_location(location: GameData.Location) -> Node:
 			var dialog := MUSEUM_INITIAL_DIALOG_SCENE.instantiate() as DialogScene
 			dialog.dialog_finished.connect(_on_museum_initial_dialog_finished)
 			return dialog
+		GameData.Location.ARCHIVE:
+			return ARCHIVE_INITIAL_DIALOG_SCENE.instantiate()
 		_:
 			return null
 

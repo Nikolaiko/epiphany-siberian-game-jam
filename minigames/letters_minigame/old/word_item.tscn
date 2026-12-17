@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b762fyjr7kvqq"]
 
-[ext_resource type="Script" uid="uid://33wabw8vxr6u" path="res://minigames/letters_minigame/scripts/word_item.gd" id="1_y7otc"]
+[ext_resource type="Script" uid="uid://33wabw8vxr6u" path="res://minigames/letters_minigame/old/scripts/word_item.gd" id="1_y7otc"]
 
 [node name="WordItem" type="MarginContainer"]
 offset_right = 40.0

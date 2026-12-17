@@ -1,0 +1,10 @@
+[gd_resource type="StyleBoxTexture" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/ui/archive_word_search/panels/ui_archive_band_selected.png" id="1_band"]
+
+[resource]
+texture = ExtResource("1_band")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0

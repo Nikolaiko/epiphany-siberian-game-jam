@@ -69,3 +69,17 @@
 13 декабря 2026. [Фон сравнения копий](art/backgrounds/bg_museum_spear_comparison.png) и [фон сравнения щитов](art/backgrounds/bg_museum_shield_comparison.png) созданы встроенным OpenAI image_gen. Раскладка повторяет [экран со шлемами](art/backgrounds/bg_museum_helmet_comparison.png), а экспонаты основаны на [фигурах из общей витрины](art/backgrounds/bg_museum_infantry_comparison.png). В запросах заданы два похожих копья с деревянными древками и железными наконечниками, треугольный щит рыцаря и красный каплевидный щит новгородца. Нижняя часть обоих фонов оставлена под игровой текст. В Aseprite фоны уменьшены до 640×360 и переведены в палитру Resurrect 64 (Kerrie Lake) без дизеринга.
 
 13 декабря 2026. [Фон «Верхняя одежда»](art/backgrounds/bg_museum_clothing_comparison.png) создан встроенным OpenAI image_gen по [экрану со щитами](art/backgrounds/bg_museum_shield_comparison.png) и [общему виду витрин](art/backgrounds/bg_museum_infantry_comparison.png). Запрос описывал разложенные в витринах предметы одежды рыцаря: светлое сюрко без рукавов с чёрным крестом и широкий орденский плащ с застёжкой. Нижняя часть оставлена под игровой текст. В Aseprite фон уменьшен до 640×360 и переведён в палитру Resurrect 64 (Kerrie Lake) без дизеринга.
+
+## Читальный зал архива — 16 декабря 2026
+
+[Встреча у входа](art/backgrounds/bg_archive_entrance.png) открывает диалог. Кадр создан встроенным OpenAI image_gen по [запросу](art/backgrounds/bg_archive_entrance_prompt.txt) с опорой на следующий кадр с летописью. В Aseprite фон уменьшен до 640×360 методом ближайшего соседа и переведён в индексированную палитру Resurrect 64 (Kerrie Lake) без дизеринга. Ручной ретуши не было.
+
+[Фон диалога студента с Лидией Марковной](art/backgrounds/bg_archive_dialogue.png) создан встроенным OpenAI image_gen. Образ студента взят из [сцены у входа в музей](art/backgrounds/bg_museum_entrance.png). По [запросу](art/backgrounds/bg_archive_dialogue_prompt.txt) архивариус показывает студенту разворот Новгородской первой летописи под зелёной лампой. В Aseprite фон уменьшен до 640×360 методом ближайшего соседа и переведён в индексированную палитру Resurrect 64 (Kerrie Lake) без дизеринга. Ручной ретуши не было.
+
+### Портреты Лидии Марковны
+
+[Строгий портрет](art/portraits/portrait_lidia_strict.png) создан встроенным OpenAI image_gen по кадру встречи у входа. Для [ироничного выражения](art/portraits/portrait_lidia_smirk.png) использован тот же портрет с изменённой мимикой. Оба [запроса](art/portraits/portrait_lidia_prompts.txt) сохранены. В Aseprite через Lua портреты уменьшены до 64×64 и переведены в палитру Resurrect 64 (Kerrie Lake) с прозрачным фоном. Контур, очки, серьга и черты лица доработаны по пикселям. Положение головы и плеч совпадает.
+
+### Поиск слов в летописи — 16 декабря 2026
+
+[Набор из 20 игровых PNG](art/ui/archive_word_search/README.md) и две панели StyleBoxTexture собраны по [макету поиска](art/ui/archive_word_search/preview/word_search_layout.png). Фон раскрытой книги создан встроенным OpenAI image_gen по [кадру читального зала](art/backgrounds/bg_archive_dialogue.png) и [запросу](art/ui/archive_word_search/source/bg_archive_chronicle_prompt.txt). В Aseprite фон уменьшен до 640×360 и переведён в Resurrect 64 (Kerrie Lake) без дизеринга. Рамка, клетки, полосы, орнамент, отметки, указатель и шкала нарисованы попиксельно в Aseprite через [Lua](art/ui/archive_word_search/source/generate.lua). В превью использованы MrPixel и демонстрационный шрифт из набора блокнота. В игровых PNG надписей нет.

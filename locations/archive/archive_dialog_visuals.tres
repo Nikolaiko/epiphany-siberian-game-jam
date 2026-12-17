@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogVisuals" format=3 uid="uid://bymx6e8rx7mqt"]
+
+[ext_resource type="Script" uid="uid://dpkxc73ajghho" path="res://ui/dialog_scene/dialog_visuals.gd" id="1_visuals"]
+[ext_resource type="Texture2D" uid="uid://f3mlb11kws5b" path="res://assets/art/backgrounds/bg_archive_entrance.png" id="2_entrance"]
+[ext_resource type="Texture2D" uid="uid://ttfa4c2f4ol2" path="res://assets/art/backgrounds/bg_archive_dialogue.png" id="3_chronicle"]
+[ext_resource type="Texture2D" uid="uid://b0noorup2oov" path="res://assets/art/portraits/portrait_student_calm.png" id="4_student"]
+[ext_resource type="Texture2D" uid="uid://dy23lbfbgy5g6" path="res://assets/art/portraits/portrait_student_surprised.png" id="5_surprised"]
+[ext_resource type="Texture2D" uid="uid://mg70lclkmisn" path="res://assets/art/portraits/portrait_lidia_strict.png" id="6_lidia"]
+[ext_resource type="Texture2D" uid="uid://cy5hr5tw4psro" path="res://assets/art/portraits/portrait_lidia_smirk.png" id="7_smirk"]
+
+[resource]
+script = ExtResource("1_visuals")
+backgrounds = Dictionary[String, Texture2D]({
+"chronicle": ExtResource("3_chronicle"),
+"initial": ExtResource("2_entrance")
+})
+portraits = Dictionary[String, Texture2D]({
+"Лидия Марковна": ExtResource("6_lidia"),
+"Лидия Марковна:smirk": ExtResource("7_smirk"),
+"Студент": ExtResource("4_student"),
+"Студент:surprised": ExtResource("5_surprised")
+})

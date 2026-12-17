@@ -1,0 +1,22 @@
+{"base_viewport":[640,360],"palette":"Resurrect 64","text_in_textures":false,"assets":[
+{"file":"bg_archive_chronicle.png","width":640,"height":360,"group":"background","state":"default"},
+{"file":"panels/ui_archive_ornament.png","width":185,"height":9,"group":"ornament","state":"default"},
+{"file":"panels/ui_archive_grid_frame.png","width":203,"height":203,"group":"frame","state":"default"},
+{"file":"cells/ui_archive_cell_normal.png","width":32,"height":32,"group":"cells","state":"normal"},
+{"file":"cells/ui_archive_cell_hover.png","width":32,"height":32,"group":"cells","state":"hover"},
+{"file":"panels/ui_archive_band_selected.png","width":27,"height":27,"group":"bands","state":"selected","nine_slice":[4,4,4,4]},
+{"file":"cells/ui_archive_cell_selected.png","width":32,"height":32,"group":"cells","state":"selected"},
+{"file":"panels/ui_archive_band_found.png","width":27,"height":27,"group":"bands","state":"found","nine_slice":[4,4,4,4]},
+{"file":"cells/ui_archive_cell_found.png","width":32,"height":32,"group":"cells","state":"found"},
+{"file":"icons/icon_archive_empty.png","width":16,"height":16,"group":"marks","state":"empty"},
+{"file":"progress/ui_archive_progress_empty.png","width":12,"height":6,"group":"progress","state":"empty"},
+{"file":"icons/icon_archive_found.png","width":16,"height":16,"group":"marks","state":"found"},
+{"file":"progress/ui_archive_progress_found.png","width":12,"height":6,"group":"progress","state":"found"},
+{"file":"icons/icon_archive_missing.png","width":16,"height":16,"group":"marks","state":"missing"},
+{"file":"progress/ui_archive_progress_missing.png","width":12,"height":6,"group":"progress","state":"missing"},
+{"file":"icons/icon_archive_mouse.png","width":16,"height":16,"group":"mouse","state":"default"},
+{"file":"icons/icon_archive_cursor.png","width":16,"height":16,"group":"cursor","state":"default"},
+{"file":"panels/ui_archive_line_divider.png","width":161,"height":1,"group":"lines","state":"divider"},
+{"file":"panels/ui_archive_line_found.png","width":161,"height":1,"group":"lines","state":"found"},
+{"file":"panels/ui_archive_line_missing.png","width":161,"height":1,"group":"lines","state":"missing"}
+]}

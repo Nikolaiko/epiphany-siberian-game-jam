@@ -357,6 +357,9 @@ sources/0 = SubResource("TileSetAtlasSource_qnhaa")
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1xb13"]
 size = Vector2(176, 112)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_archive"]
+size = Vector2(175, 35)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hakdn"]
 content_margin_left = 4.0
 content_margin_top = 2.0
@@ -1080,8 +1083,17 @@ theme_override_font_sizes/font_size = 12
 text = "Архив"
 horizontal_alignment = 1
 
-[node name="Entrance" type="Marker2D" parent="WorldObjects/Archive" unique_id=818009547]
+[node name="ArchiveEntrance" type="Marker2D" parent="WorldObjects/Archive" unique_id=818009547]
+unique_name_in_owner = true
 position = Vector2(0, 24)
+
+[node name="ArchiveEntranceArea" type="Area2D" parent="WorldObjects/Archive"]
+unique_name_in_owner = true
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldObjects/Archive/ArchiveEntranceArea"]
+position = Vector2(0, 18)
+shape = SubResource("RectangleShape2D_archive")
 
 [node name="Cinema" type="Node2D" parent="WorldObjects" unique_id=276981722]
 position = Vector2(1120, 224)

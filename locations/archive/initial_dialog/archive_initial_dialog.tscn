@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c2wfbvmdys73h"]
+
+[ext_resource type="PackedScene" uid="uid://ch7nmqi4db66m" path="res://ui/dialog_scene/dialog_scene.tscn" id="1_dialog"]
+[ext_resource type="Resource" uid="uid://b112n0jimql01" path="res://data/dialoges/archive_initial.dialogue" id="2_initial"]
+[ext_resource type="Resource" uid="uid://bymx6e8rx7mqt" path="res://locations/archive/archive_dialog_visuals.tres" id="3_visuals"]
+
+[node name="ArchiveInitialDialog" instance=ExtResource("1_dialog")]
+dialogue_resource = ExtResource("2_initial")
+last_button_text = "Начать поиск"
+visuals = ExtResource("3_visuals")

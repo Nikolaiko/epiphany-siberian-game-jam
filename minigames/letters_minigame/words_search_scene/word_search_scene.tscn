@@ -1,0 +1,359 @@
+[gd_scene format=3 uid="uid://1s0hweale0n6"]
+
+[ext_resource type="Texture2D" uid="uid://dmxmmhtwxcd7u" path="res://assets/art/ui/archive_word_search/bg_archive_chronicle.png" id="1_gd1y2"]
+[ext_resource type="FontFile" uid="uid://bglj5ubpul8ap" path="res://assets/fonts/MrPixel.ttf" id="2_jqlbj"]
+[ext_resource type="Texture2D" uid="uid://dxq33f53ed5uj" path="res://assets/art/ui/archive_word_search/panels/ui_archive_ornament.png" id="3_so5tw"]
+[ext_resource type="Texture2D" uid="uid://2hvypwc52qdq" path="res://assets/art/ui/archive_word_search/panels/ui_archive_grid_frame.png" id="4_bkwj4"]
+[ext_resource type="Texture2D" uid="uid://bp3of5u0ht2rp" path="res://assets/art/ui/archive_word_search/icons/icon_archive_mouse.png" id="5_jqlbj"]
+[ext_resource type="Texture2D" uid="uid://16ml1opnu5v7" path="res://assets/art/ui/archive_word_search/cells/ui_archive_cell_normal.png" id="6_cell"]
+
+[node name="WordSearchScene" type="Control" unique_id=1007104380]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Book" type="TextureRect" parent="." unique_id=913413190]
+layout_mode = 1
+offset_right = 640.0
+offset_bottom = 360.0
+mouse_filter = 2
+texture = ExtResource("1_gd1y2")
+
+[node name="ChronicleTitle" type="Label" parent="." unique_id=472025150]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 29.0
+offset_right = 306.0
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(0.43137255, 0.15294118, 0.15294118, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Летопись 1242 года"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ChronicleOrnament" type="TextureRect" parent="." unique_id=2081932508]
+layout_mode = 0
+offset_left = 106.0
+offset_top = 55.0
+offset_right = 291.0
+offset_bottom = 64.0
+mouse_filter = 2
+texture = ExtResource("3_so5tw")
+
+[node name="Frame" type="TextureRect" parent="." unique_id=1182713584]
+layout_mode = 0
+offset_left = 97.0
+offset_top = 67.0
+offset_right = 300.0
+offset_bottom = 270.0
+mouse_filter = 2
+texture = ExtResource("4_bkwj4")
+
+[node name="Board" type="Control" parent="." unique_id=2107673053]
+anchors_preset = 0
+offset_left = 102.0
+offset_top = 72.0
+offset_right = 294.0
+offset_bottom = 264.0
+
+[node name="Cells" type="GridContainer" parent="Board" unique_id=682874469]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 0
+columns = 6
+
+[node name="Cell11" type="TextureRect" parent="Board/Cells" unique_id=1029039954]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell12" type="TextureRect" parent="Board/Cells" unique_id=490673879]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell13" type="TextureRect" parent="Board/Cells" unique_id=581707616]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell14" type="TextureRect" parent="Board/Cells" unique_id=1112293394]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell15" type="TextureRect" parent="Board/Cells" unique_id=831332293]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell16" type="TextureRect" parent="Board/Cells" unique_id=2065330466]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell21" type="TextureRect" parent="Board/Cells" unique_id=1366591952]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell22" type="TextureRect" parent="Board/Cells" unique_id=2117123291]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell23" type="TextureRect" parent="Board/Cells" unique_id=2110629531]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell24" type="TextureRect" parent="Board/Cells" unique_id=1305528750]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell25" type="TextureRect" parent="Board/Cells" unique_id=1748608539]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell26" type="TextureRect" parent="Board/Cells" unique_id=902190349]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell31" type="TextureRect" parent="Board/Cells" unique_id=2014685049]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell32" type="TextureRect" parent="Board/Cells" unique_id=1929987686]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell33" type="TextureRect" parent="Board/Cells" unique_id=1130361852]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell34" type="TextureRect" parent="Board/Cells" unique_id=1378767289]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell35" type="TextureRect" parent="Board/Cells" unique_id=1591740519]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell36" type="TextureRect" parent="Board/Cells" unique_id=882674080]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell41" type="TextureRect" parent="Board/Cells" unique_id=1794059687]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell42" type="TextureRect" parent="Board/Cells" unique_id=1474148788]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell43" type="TextureRect" parent="Board/Cells" unique_id=1682597698]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell44" type="TextureRect" parent="Board/Cells" unique_id=205865303]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell45" type="TextureRect" parent="Board/Cells" unique_id=313372393]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell46" type="TextureRect" parent="Board/Cells" unique_id=488000332]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell51" type="TextureRect" parent="Board/Cells" unique_id=1144527190]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell52" type="TextureRect" parent="Board/Cells" unique_id=776903665]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell53" type="TextureRect" parent="Board/Cells" unique_id=1791848453]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell54" type="TextureRect" parent="Board/Cells" unique_id=2091910866]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell55" type="TextureRect" parent="Board/Cells" unique_id=287550524]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell56" type="TextureRect" parent="Board/Cells" unique_id=1321674612]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell61" type="TextureRect" parent="Board/Cells" unique_id=891814637]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell62" type="TextureRect" parent="Board/Cells" unique_id=1160233465]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell63" type="TextureRect" parent="Board/Cells" unique_id=721846249]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell64" type="TextureRect" parent="Board/Cells" unique_id=1059639633]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell65" type="TextureRect" parent="Board/Cells" unique_id=930403058]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="Cell66" type="TextureRect" parent="Board/Cells" unique_id=1605534635]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("6_cell")
+
+[node name="MouseIcon" type="TextureRect" parent="." unique_id=11697254]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 282.0
+offset_right = 126.0
+offset_bottom = 298.0
+mouse_filter = 2
+texture = ExtResource("5_jqlbj")
+
+[node name="Hint" type="Label" parent="." unique_id=1817523435]
+layout_mode = 0
+offset_left = 135.0
+offset_top = 279.0
+offset_right = 305.0
+offset_bottom = 299.0
+theme_override_colors/font_color = Color(0.18039216, 0.13333334, 0.18431373, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+theme_override_font_sizes/font_size = 12
+text = "Выделяй слова мышью"
+vertical_alignment = 1
+
+[node name="ListTitle" type="Label" parent="." unique_id=113306602]
+layout_mode = 0
+offset_left = 335.0
+offset_top = 29.0
+offset_right = 551.0
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(0.43137255, 0.15294118, 0.15294118, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Список слов"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ListOrnament" type="TextureRect" parent="." unique_id=1110517699]
+layout_mode = 0
+offset_left = 351.0
+offset_top = 55.0
+offset_right = 536.0
+offset_bottom = 64.0
+mouse_filter = 2
+texture = ExtResource("3_so5tw")
+
+[node name="Words" type="VBoxContainer" parent="." unique_id=368823941]
+layout_mode = 0
+offset_left = 363.0
+offset_top = 71.0
+offset_right = 524.0
+offset_bottom = 260.0
+theme_override_constants/separation = 0
+
+[node name="Progress" type="HBoxContainer" parent="." unique_id=2070895713]
+layout_mode = 0
+offset_left = 391.0
+offset_top = 266.0
+offset_right = 493.0
+offset_bottom = 272.0
+theme_override_constants/separation = 3
+
+[node name="Counter" type="Label" parent="." unique_id=1765298363]
+layout_mode = 0
+offset_left = 335.0
+offset_top = 279.0
+offset_right = 551.0
+offset_bottom = 299.0
+theme_override_colors/font_color = Color(0.21568628, 0.30588236, 0.2901961, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+theme_override_font_sizes/font_size = 12
+text = "Найдено 0 из 7"
+horizontal_alignment = 1
+vertical_alignment = 1
