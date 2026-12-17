@@ -8,6 +8,7 @@ const TOWN_SCENE: PackedScene = preload("res://locations/walkable_city/City.tscn
 var _notebook_available: bool = false
 @onready var _notebook_control: Control = $NotebookScene/NotepadMenu
 
+
 func _ready() -> void:
 	SceneRouter.setup($Container)
 	SceneRouter.scene_opened.connect(_on_scene_opened)
@@ -19,10 +20,12 @@ func _ready() -> void:
 	title_scene.exit_game_pressed.connect(_on_exit_game_pressed)
 	SceneRouter.fast_go_to(title_scene)
 
+
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed(&"toggle_notebook", false, true):
 		if _toggle_notebook():
 			get_viewport().set_input_as_handled()
+
 
 func _toggle_notebook() -> bool:
 	if not _notebook_control.visible and (not _notebook_available or get_tree().is_paused()):
@@ -32,12 +35,14 @@ func _toggle_notebook() -> bool:
 	get_tree().paused = _notebook_control.visible
 	return true
 
+
 func _on_scene_opened(scene: Node) -> void:
 	_notebook_available = scene.scene_file_path == TOWN_SCENE.resource_path
 
 	var city_scene: CityScene = scene as CityScene
 	if city_scene != null:
 		city_scene.notebook_button_pressed.connect(_toggle_notebook)
+
 
 func _on_start_game_pressed() -> void:
 	var history_scene: StoryScene = STORY_SCENE.instantiate()

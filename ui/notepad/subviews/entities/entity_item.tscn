@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://sayf4ihyhee1"]
+
+[ext_resource type="Texture2D" uid="uid://cjmrhamescbua" path="res://assets/art/ui/notebook/entries/ui_notebook_entry_normal.png" id="1_r2upx"]
+[ext_resource type="Texture2D" uid="uid://cwlj3ev5huhb0" path="res://assets/art/ui/notebook/entries/ui_notebook_entry_selected.png" id="2_k7rbv"]
+[ext_resource type="Texture2D" uid="uid://bwkoo8omptwjq" path="res://assets/art/ui/notebook/entries/ui_notebook_entry_hover.png" id="3_pt01e"]
+[ext_resource type="Texture2D" uid="uid://ckwpl3lkfaljo" path="res://assets/art/ui/notebook/entries/ui_notebook_entry_disabled.png" id="4_rry6v"]
+[ext_resource type="Texture2D" uid="uid://4rubax27ljm6" path="res://assets/art/ui/notebook/entries/ui_notebook_entry_focus.png" id="5_35weq"]
+[ext_resource type="Script" uid="uid://b5i482pcjpi0w" path="res://ui/notepad/subviews/entities/entity_item.gd" id="6_8c8eg"]
+[ext_resource type="FontFile" uid="uid://bglj5ubpul8ap" path="res://assets/fonts/MrPixel.ttf" id="7_q4mqn"]
+[ext_resource type="Texture2D" uid="uid://cttmkj38rddag" path="res://assets/art/ui/notebook/icons/icon_notebook_verified_light.png" id="8_pv6ui"]
+
+[node name="EntityButton" type="TextureButton" unique_id=965833292]
+offset_right = 160.0
+offset_bottom = 32.0
+toggle_mode = true
+texture_normal = ExtResource("1_r2upx")
+texture_pressed = ExtResource("2_k7rbv")
+texture_hover = ExtResource("3_pt01e")
+texture_disabled = ExtResource("4_rry6v")
+texture_focused = ExtResource("5_35weq")
+script = ExtResource("6_8c8eg")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1143913692]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=357539011]
+layout_mode = 2
+
+[node name="Number" type="Label" parent="MarginContainer/HBoxContainer" unique_id=131360832]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.29803923, 0.24313726, 0.14117648, 1)
+theme_override_fonts/font = ExtResource("7_q4mqn")
+text = "1"
+
+[node name="Name" type="Label" parent="MarginContainer/HBoxContainer" unique_id=92485814]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.29803923, 0.24313726, 0.14117648, 1)
+theme_override_fonts/font = ExtResource("7_q4mqn")
+text = "Единство"
+text_overrun_behavior = 3
+
+[node name="Icon" type="TextureRect" parent="MarginContainer/HBoxContainer" unique_id=1365236176]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("8_pv6ui")
+stretch_mode = 3
