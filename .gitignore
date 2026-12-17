@@ -19,3 +19,4 @@ mono_crash.*.json
 
 # Export path
 web_version/
+/itch/
