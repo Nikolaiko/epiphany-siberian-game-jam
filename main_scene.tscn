@@ -2,10 +2,19 @@
 
 [ext_resource type="Script" uid="uid://bkfamye8oryaf" path="res://main_scene.gd" id="1_8scqy"]
 [ext_resource type="PackedScene" uid="uid://c4os16fd6ooy8" path="res://ui/debug_menu/debug_scene.tscn" id="2_2c62f"]
+[ext_resource type="PackedScene" uid="uid://bltu3wbwjhhws" path="res://ui/notepad/notepad_menu.tscn" id="2_gyfs4"]
 
 [node name="MainScene" type="Node2D" unique_id=1119548231]
+process_mode = 3
 script = ExtResource("1_8scqy")
 
 [node name="Container" type="Node" parent="." unique_id=1493425814]
+process_mode = 1
+
+[node name="NotebookScene" type="CanvasLayer" parent="." unique_id=715120226]
+layer = 2
+
+[node name="NotepadMenu" parent="NotebookScene" unique_id=188250639 instance=ExtResource("2_gyfs4")]
+visible = false
 
 [node name="DebugScene" parent="." unique_id=1246739756 instance=ExtResource("2_2c62f")]
