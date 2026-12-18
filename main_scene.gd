@@ -102,7 +102,7 @@ func _on_museum_completion_scene_closed() -> void:
 	city_scene.set_return_from(GameData.Location.MUSEUM)
 	await SceneRouter.go_to(city_scene)
 
-	var card := GameData.get_card_by_id(&"k2")
+	var card: CardData = GameData.get_card_by_id(&"k2")
 	if card == null or GameData.cards[card] == GameData.CardSide.FACT:
 		return
 
