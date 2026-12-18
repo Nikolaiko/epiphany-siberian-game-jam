@@ -4,8 +4,11 @@
 [ext_resource type="FontFile" uid="uid://bglj5ubpul8ap" path="res://assets/fonts/MrPixel.ttf" id="2_jqlbj"]
 [ext_resource type="Texture2D" uid="uid://dxq33f53ed5uj" path="res://assets/art/ui/archive_word_search/panels/ui_archive_ornament.png" id="3_so5tw"]
 [ext_resource type="Texture2D" uid="uid://2hvypwc52qdq" path="res://assets/art/ui/archive_word_search/panels/ui_archive_grid_frame.png" id="4_bkwj4"]
+[ext_resource type="Script" uid="uid://dvgodvg4qx4di" path="res://minigames/letters_minigame/words_search_scene/subviews/cells_board.gd" id="5_igxb3"]
 [ext_resource type="Texture2D" uid="uid://bp3of5u0ht2rp" path="res://assets/art/ui/archive_word_search/icons/icon_archive_mouse.png" id="5_jqlbj"]
 [ext_resource type="Texture2D" uid="uid://16ml1opnu5v7" path="res://assets/art/ui/archive_word_search/cells/ui_archive_cell_normal.png" id="6_cell"]
+[ext_resource type="Texture2D" uid="uid://di5khe4215vga" path="res://assets/art/ui/archive_word_search/cells/ui_archive_cell_hover.png" id="7_8bp7f"]
+[ext_resource type="StyleBox" path="res://assets/art/ui/archive_word_search/panels/ui_archive_band_selected.tres" id="8_8bp7f"]
 
 [node name="WordSearchScene" type="Control" unique_id=1007104380]
 layout_mode = 3
@@ -58,6 +61,9 @@ offset_left = 102.0
 offset_top = 72.0
 offset_right = 294.0
 offset_bottom = 264.0
+script = ExtResource("5_igxb3")
+normal_texture = ExtResource("6_cell")
+hover_texture = ExtResource("7_8bp7f")
 
 [node name="Cells" type="GridContainer" parent="Board" unique_id=682874469]
 layout_mode = 1
@@ -286,6 +292,354 @@ custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 mouse_filter = 2
 texture = ExtResource("6_cell")
+
+[node name="FoundPannels" type="Control" parent="Board" unique_id=2004061175]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="SelectionPanel" type="Panel" parent="Board" unique_id=249409222]
+layout_mode = 1
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+theme_override_styles/panel = ExtResource("8_8bp7f")
+
+[node name="Letters" type="GridContainer" parent="Board" unique_id=261917530]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 0
+columns = 6
+
+[node name="Letter11" type="Label" parent="Board/Letters" unique_id=1407042002]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "А"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter12" type="Label" parent="Board/Letters" unique_id=1394948023]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Л"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter13" type="Label" parent="Board/Letters" unique_id=1850895005]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Ё"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter14" type="Label" parent="Board/Letters" unique_id=1755926358]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Д"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter15" type="Label" parent="Board/Letters" unique_id=1629743525]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "У"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter16" type="Label" parent="Board/Letters" unique_id=92409831]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Р"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter21" type="Label" parent="Board/Letters" unique_id=2087198063]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "С"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter22" type="Label" parent="Board/Letters" unique_id=1861501518]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Е"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter23" type="Label" parent="Board/Letters" unique_id=890642249]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Ч"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter24" type="Label" parent="Board/Letters" unique_id=1981387127]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "А"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter25" type="Label" parent="Board/Letters" unique_id=335949052]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "З"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter26" type="Label" parent="Board/Letters" unique_id=346341897]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "П"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter31" type="Label" parent="Board/Letters" unique_id=1101216245]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "В"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter32" type="Label" parent="Board/Letters" unique_id=545718043]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "И"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter33" type="Label" parent="Board/Letters" unique_id=1638180172]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Т"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter34" type="Label" parent="Board/Letters" unique_id=1200743086]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Р"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter35" type="Label" parent="Board/Letters" unique_id=551821287]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "М"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter36" type="Label" parent="Board/Letters" unique_id=191582149]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "О"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter41" type="Label" parent="Board/Letters" unique_id=970669828]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Ч"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter42" type="Label" parent="Board/Letters" unique_id=1158724734]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "У"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter43" type="Label" parent="Board/Letters" unique_id=1379150716]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Д"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter44" type="Label" parent="Board/Letters" unique_id=523153217]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Ь"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter45" type="Label" parent="Board/Letters" unique_id=140767756]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Е"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter46" type="Label" parent="Board/Letters" unique_id=146885653]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Л"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter51" type="Label" parent="Board/Letters" unique_id=1381030581]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "О"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter52" type="Label" parent="Board/Letters" unique_id=432873235]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Р"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter53" type="Label" parent="Board/Letters" unique_id=962769798]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "А"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter54" type="Label" parent="Board/Letters" unique_id=567886424]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Т"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter55" type="Label" parent="Board/Letters" unique_id=2125013882]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Н"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter56" type="Label" parent="Board/Letters" unique_id=66699763]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "К"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter61" type="Label" parent="Board/Letters" unique_id=1087525421]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "С"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter62" type="Label" parent="Board/Letters" unique_id=914624724]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "В"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter63" type="Label" parent="Board/Letters" unique_id=834496137]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "И"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter64" type="Label" parent="Board/Letters" unique_id=468522430]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Н"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter65" type="Label" parent="Board/Letters" unique_id=1242905481]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Ь"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Letter66" type="Label" parent="Board/Letters" unique_id=855769427]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jqlbj")
+text = "Я"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="MouseIcon" type="TextureRect" parent="." unique_id=11697254]
 layout_mode = 0
