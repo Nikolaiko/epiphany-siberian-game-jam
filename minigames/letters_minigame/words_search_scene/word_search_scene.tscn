@@ -1,14 +1,21 @@
 [gd_scene format=3 uid="uid://1s0hweale0n6"]
 
+[ext_resource type="Script" uid="uid://dlrc83dnkd8ya" path="res://minigames/letters_minigame/words_search_scene/word_search_scene.gd" id="1_16nc6"]
 [ext_resource type="Texture2D" uid="uid://dmxmmhtwxcd7u" path="res://assets/art/ui/archive_word_search/bg_archive_chronicle.png" id="1_gd1y2"]
+[ext_resource type="Resource" uid="uid://coemnsmxwlkow" path="res://data/dialoges/archive_after_game.dialogue" id="2_e1rw8"]
 [ext_resource type="FontFile" uid="uid://bglj5ubpul8ap" path="res://assets/fonts/MrPixel.ttf" id="2_jqlbj"]
+[ext_resource type="Resource" uid="uid://bymx6e8rx7mqt" path="res://locations/archive/archive_dialog_visuals.tres" id="3_hujx0"]
 [ext_resource type="Texture2D" uid="uid://dxq33f53ed5uj" path="res://assets/art/ui/archive_word_search/panels/ui_archive_ornament.png" id="3_so5tw"]
 [ext_resource type="Texture2D" uid="uid://2hvypwc52qdq" path="res://assets/art/ui/archive_word_search/panels/ui_archive_grid_frame.png" id="4_bkwj4"]
-[ext_resource type="Script" uid="uid://dvgodvg4qx4di" path="res://minigames/letters_minigame/words_search_scene/subviews/cells_board.gd" id="5_igxb3"]
+[ext_resource type="Script" uid="uid://dvgodvg4qx4di" path="res://minigames/letters_minigame/words_search_scene/subviews/cell_board/cells_board.gd" id="5_igxb3"]
 [ext_resource type="Texture2D" uid="uid://bp3of5u0ht2rp" path="res://assets/art/ui/archive_word_search/icons/icon_archive_mouse.png" id="5_jqlbj"]
 [ext_resource type="Texture2D" uid="uid://16ml1opnu5v7" path="res://assets/art/ui/archive_word_search/cells/ui_archive_cell_normal.png" id="6_cell"]
 [ext_resource type="Texture2D" uid="uid://di5khe4215vga" path="res://assets/art/ui/archive_word_search/cells/ui_archive_cell_hover.png" id="7_8bp7f"]
+[ext_resource type="StyleBox" path="res://assets/art/ui/archive_word_search/panels/ui_archive_band_found.tres" id="7_50rn4"]
 [ext_resource type="StyleBox" path="res://assets/art/ui/archive_word_search/panels/ui_archive_band_selected.tres" id="8_8bp7f"]
+[ext_resource type="PackedScene" uid="uid://demcp82i2tu63" path="res://minigames/letters_minigame/words_search_scene/subviews/word_row/word_row.tscn" id="10_oslsd"]
+[ext_resource type="Script" uid="uid://dl0d0cecykrhw" path="res://minigames/letters_minigame/words_search_scene/subviews/words_list/words_list.gd" id="11_fptfk"]
+[ext_resource type="PackedScene" uid="uid://bnh47qnqle8p6" path="res://ui/dialog_box/dialog_box.tscn" id="14_jgy7d"]
 
 [node name="WordSearchScene" type="Control" unique_id=1007104380]
 layout_mode = 3
@@ -17,6 +24,9 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_16nc6")
+dialog_resource = ExtResource("2_e1rw8")
+dialog_visuals = ExtResource("3_hujx0")
 
 [node name="Book" type="TextureRect" parent="." unique_id=913413190]
 layout_mode = 1
@@ -56,12 +66,15 @@ mouse_filter = 2
 texture = ExtResource("4_bkwj4")
 
 [node name="Board" type="Control" parent="." unique_id=2107673053]
+unique_name_in_owner = true
 anchors_preset = 0
 offset_left = 102.0
 offset_top = 72.0
 offset_right = 294.0
 offset_bottom = 264.0
 script = ExtResource("5_igxb3")
+_selected_style = ExtResource("8_8bp7f")
+_found_style = ExtResource("7_50rn4")
 normal_texture = ExtResource("6_cell")
 hover_texture = ExtResource("7_8bp7f")
 
@@ -297,6 +310,7 @@ texture = ExtResource("6_cell")
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
+mouse_filter = 2
 
 [node name="SelectionPanel" type="Panel" parent="Board" unique_id=249409222]
 layout_mode = 1
@@ -683,13 +697,50 @@ offset_bottom = 64.0
 mouse_filter = 2
 texture = ExtResource("3_so5tw")
 
-[node name="Words" type="VBoxContainer" parent="." unique_id=368823941]
+[node name="WordsList" type="VBoxContainer" parent="." unique_id=368823941]
+unique_name_in_owner = true
 layout_mode = 0
 offset_left = 363.0
 offset_top = 71.0
 offset_right = 524.0
 offset_bottom = 260.0
 theme_override_constants/separation = 0
+script = ExtResource("11_fptfk")
+
+[node name="WordRow1" parent="WordsList" unique_id=1639042451 instance=ExtResource("10_oslsd")]
+layout_mode = 2
+text = "СВИНЬЯ"
+show_divider = true
+
+[node name="WordRow2" parent="WordsList" unique_id=2046260146 instance=ExtResource("10_oslsd")]
+layout_mode = 2
+text = "УЗМЕНЬ"
+show_divider = true
+
+[node name="WordRow3" parent="WordsList" unique_id=1697935419 instance=ExtResource("10_oslsd")]
+layout_mode = 2
+text = "СЕЧА"
+show_divider = true
+
+[node name="WordRow4" parent="WordsList" unique_id=1507448238 instance=ExtResource("10_oslsd")]
+layout_mode = 2
+text = "ЧУДЬ"
+show_divider = true
+
+[node name="WordRow5" parent="WordsList" unique_id=1172949581 instance=ExtResource("10_oslsd")]
+layout_mode = 2
+text = "ЛЁД"
+show_divider = true
+
+[node name="WordRow6" parent="WordsList" unique_id=870651693 instance=ExtResource("10_oslsd")]
+layout_mode = 2
+text = "ПОЛК"
+show_divider = true
+
+[node name="WordRow7" parent="WordsList" unique_id=1952470814 instance=ExtResource("10_oslsd")]
+layout_mode = 2
+text = "УТОНУЛИ"
+show_divider = false
 
 [node name="Progress" type="HBoxContainer" parent="." unique_id=2070895713]
 layout_mode = 0
@@ -699,15 +750,7 @@ offset_right = 493.0
 offset_bottom = 272.0
 theme_override_constants/separation = 3
 
-[node name="Counter" type="Label" parent="." unique_id=1765298363]
-layout_mode = 0
-offset_left = 335.0
-offset_top = 279.0
-offset_right = 551.0
-offset_bottom = 299.0
-theme_override_colors/font_color = Color(0.21568628, 0.30588236, 0.2901961, 1)
-theme_override_fonts/font = ExtResource("2_jqlbj")
-theme_override_font_sizes/font_size = 12
-text = "Найдено 0 из 7"
-horizontal_alignment = 1
-vertical_alignment = 1
+[node name="DialogBox" parent="." unique_id=456256347 instance=ExtResource("14_jgy7d")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1

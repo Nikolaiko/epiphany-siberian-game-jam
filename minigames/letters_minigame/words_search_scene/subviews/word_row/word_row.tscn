@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://demcp82i2tu63"]
+
+[ext_resource type="Texture2D" uid="uid://crlps82crpqsq" path="res://assets/art/ui/archive_word_search/icons/icon_archive_empty.png" id="1_1f4i2"]
+[ext_resource type="Script" uid="uid://8b6xsi7veyxc" path="res://minigames/letters_minigame/words_search_scene/subviews/word_row/word_row.gd" id="1_e1qk3"]
+[ext_resource type="FontVariation" path="res://assets/fonts/mr_pixel_spaced.tres" id="2_e1qk3"]
+[ext_resource type="Texture2D" uid="uid://bkc4ebsqqt5gd" path="res://assets/art/ui/archive_word_search/panels/ui_archive_line_missing.png" id="3_2e5mi"]
+[ext_resource type="Texture2D" uid="uid://bm3c8f03weef6" path="res://assets/art/ui/archive_word_search/panels/ui_archive_line_found.png" id="3_87pci"]
+[ext_resource type="Texture2D" uid="uid://b7ctjrdnmas6m" path="res://assets/art/ui/archive_word_search/icons/icon_archive_found.png" id="4_56vcc"]
+[ext_resource type="Texture2D" uid="uid://bn0fnssvqqde0" path="res://assets/art/ui/archive_word_search/panels/ui_archive_line_divider.png" id="4_w803k"]
+[ext_resource type="Texture2D" uid="uid://bo6ljohl6trdf" path="res://assets/art/ui/archive_word_search/icons/icon_archive_missing.png" id="5_gjr8c"]
+
+[node name="WordRow" type="Control" unique_id=1639042451]
+custom_minimum_size = Vector2(161, 27)
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_e1qk3")
+text = null
+show_divider = null
+found_line = ExtResource("3_87pci")
+missing_line = ExtResource("3_2e5mi")
+found_icon = ExtResource("4_56vcc")
+missing_icon = ExtResource("5_gjr8c")
+
+[node name="Mark" type="TextureRect" parent="." unique_id=501101811]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 5.0
+offset_right = 18.0
+offset_bottom = -6.0
+grow_vertical = 2
+texture = ExtResource("1_1f4i2")
+
+[node name="Strike" type="TextureRect" parent="." unique_id=1342418936]
+visible = false
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 32.0
+offset_top = -0.5
+offset_right = 32.0
+offset_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_87pci")
+expand_mode = 1
+
+[node name="Word" type="Label" parent="." unique_id=622108579]
+custom_minimum_size = Vector2(129, 26)
+layout_mode = 0
+offset_left = 32.0
+offset_right = 161.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0.18039216, 0.13333334, 0.18431373, 1)
+theme_override_fonts/font = ExtResource("2_e1qk3")
+text = "ЛЁД"
+vertical_alignment = 1
+
+[node name="Divider" type="TextureRect" parent="." unique_id=212325804]
+layout_mode = 0
+offset_top = 27.0
+offset_right = 161.0
+offset_bottom = 28.0
+texture = ExtResource("4_w803k")

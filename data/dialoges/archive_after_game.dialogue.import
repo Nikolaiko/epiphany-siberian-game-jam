@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://coemnsmxwlkow"
+path="res://.godot/imported/archive_after_game.dialogue-83aa747fca8843bae1e888b6efa8a013.tres"
+
+[deps]
+
+source_file="res://data/dialoges/archive_after_game.dialogue"
+dest_files=["res://.godot/imported/archive_after_game.dialogue-83aa747fca8843bae1e888b6efa8a013.tres"]
+
+[params]
+
+defaults=true
