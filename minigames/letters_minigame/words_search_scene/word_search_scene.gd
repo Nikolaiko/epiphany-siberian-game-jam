@@ -1,6 +1,8 @@
 class_name WordSearchScene
 extends Control
 
+signal game_completed()
+
 @export var dialog_resource: DialogueResource
 @export var dialog_visuals: DialogVisuals
 
@@ -17,6 +19,7 @@ func _on_word_found(word: String) -> void:
 
     if board.found_words.size() == board.words.size():
         dialog.show()
+        dialog.dialog_finished.connect(game_completed.emit)
         dialog.start_dialogue(
             dialog_resource,
             dialog_visuals

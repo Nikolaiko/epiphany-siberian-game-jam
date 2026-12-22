@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bad8c8mp3tsb3"]
+
+[ext_resource type="PackedScene" uid="uid://ch7nmqi4db66m" path="res://ui/dialog_scene/dialog_scene.tscn" id="1_dialog"]
+[ext_resource type="Resource" uid="uid://bkp7deqbbwxva" path="res://data/dialoges/archive_completing.dialogue" id="2_completing"]
+[ext_resource type="Resource" uid="uid://bymx6e8rx7mqt" path="res://locations/archive/archive_dialog_visuals.tres" id="3_visuals"]
+
+[node name="ArchiveCompletingDialog" instance=ExtResource("1_dialog")]
+dialogue_resource = ExtResource("2_completing")
+last_button_text = "Вернуться в город"
+visuals = ExtResource("3_visuals")

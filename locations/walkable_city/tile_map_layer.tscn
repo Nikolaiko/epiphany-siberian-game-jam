@@ -1085,7 +1085,7 @@ horizontal_alignment = 1
 
 [node name="ArchiveEntrance" type="Marker2D" parent="WorldObjects/Archive" unique_id=818009547]
 unique_name_in_owner = true
-position = Vector2(0, 24)
+position = Vector2(0, 34)
 
 [node name="ArchiveEntranceArea" type="Area2D" parent="WorldObjects/Archive"]
 unique_name_in_owner = true

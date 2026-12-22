@@ -14,6 +14,13 @@ const MUSEUM_COMPLETION_DIALOG_SCENE: PackedScene = preload("res://locations/mus
 const ARCHIVE_INITIAL_DIALOG_SCENE: PackedScene = preload(
 	"res://locations/archive/initial_dialog/archive_initial_dialog.tscn"
 )
+const WORDS_SEARCH_SCENE: PackedScene = preload(
+	"res://minigames/letters_minigame/words_search_scene/word_search_scene.tscn"
+)
+const ARCHIVE_COMPLETION_DIALOG_SCENE: PackedScene = preload(
+	"res://locations/archive/completing_dialog/archive_completing_dialog.tscn"
+)
+
 
 var history_scene: StoryScene
 var _notebook_available: bool = false
@@ -81,9 +88,21 @@ func _get_scene_by_location(location: GameData.Location) -> Node:
 			dialog.dialog_finished.connect(_on_museum_initial_dialog_finished)
 			return dialog
 		GameData.Location.ARCHIVE:
-			return ARCHIVE_INITIAL_DIALOG_SCENE.instantiate()
+			var dialog := ARCHIVE_INITIAL_DIALOG_SCENE.instantiate() as DialogScene
+			dialog.dialog_finished.connect(_on_archive_initial_dialog_finished)
+			return dialog
 		_:
 			return null
+
+func _on_archive_initial_dialog_finished() -> void:
+	var words_minigame: WordSearchScene = WORDS_SEARCH_SCENE.instantiate() as WordSearchScene
+	words_minigame.game_completed.connect(_on_letters_minigame_completed)
+	SceneRouter.go_to(words_minigame)
+
+func _on_letters_minigame_completed() -> void:
+	var dialog := ARCHIVE_COMPLETION_DIALOG_SCENE.instantiate() as DialogScene
+	dialog.dialog_finished.connect(_complete_location.bind(GameData.Location.ARCHIVE, &"k3"))
+	SceneRouter.go_to(dialog)
 
 func _on_museum_initial_dialog_finished() -> void:
 	var comparison_scene: InfantryComparison = INFANTRY_COMPARISON_SCENE.instantiate() as InfantryComparison
@@ -92,17 +111,17 @@ func _on_museum_initial_dialog_finished() -> void:
 
 func _on_museum_comparison_scene_closed() -> void:
 	var museum_scene: DialogScene = MUSEUM_COMPLETION_DIALOG_SCENE.instantiate() as DialogScene
-	museum_scene.dialog_finished.connect(_on_museum_completion_scene_closed)
+	museum_scene.dialog_finished.connect(_complete_location.bind(GameData.Location.MUSEUM, &"k2"))
 	SceneRouter.go_to(museum_scene)
 
-func _on_museum_completion_scene_closed() -> void:
-	GameData.visit_location(GameData.Location.MUSEUM)
+func _complete_location(location: GameData.Location, card_id: StringName) -> void:
+	GameData.visit_location(location)
 
 	var city_scene: WalkableCityScene = CITY_SCENE.instantiate() as WalkableCityScene
-	city_scene.set_return_from(GameData.Location.MUSEUM)
+	city_scene.set_return_from(location)
 	await SceneRouter.go_to(city_scene)
 
-	var card: CardData = GameData.get_card_by_id(&"k2")
+	var card: CardData = GameData.get_card_by_id(card_id)
 	if card == null or GameData.cards[card] == GameData.CardSide.FACT:
 		return
 
