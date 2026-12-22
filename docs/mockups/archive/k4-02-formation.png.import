@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dmxmmhtwxcd7u"
-path="res://.godot/imported/bg_archive_chronicle.png-b58bbf90db62836d5458140ed454d7a3.ctex"
+uid="uid://d3sug4ypgp03r"
+path="res://.godot/imported/k4-02-formation.png-d61dba40e81843f986f15398c6c9af9e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/ui/archive_word_search/bg_archive_chronicle.png"
-dest_files=["res://.godot/imported/bg_archive_chronicle.png-b58bbf90db62836d5458140ed454d7a3.ctex"]
+source_file="res://docs/mockups/archive/k4-02-formation.png"
+dest_files=["res://.godot/imported/k4-02-formation.png-d61dba40e81843f986f15398c6c9af9e.ctex"]
 
 [params]
 

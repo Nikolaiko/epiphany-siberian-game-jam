@@ -1,0 +1,1081 @@
+{
+  "canvas": [
+    640,
+    360
+  ],
+  "palette": "Resurrect 64",
+  "font": "res://assets/fonts/MrPixel.ttf",
+  "filter": "nearest",
+  "units": [
+    "archers",
+    "bishop",
+    "chud",
+    "druzhina",
+    "order"
+  ],
+  "assets": [
+    {
+      "file": "backgrounds/bg_lake.png",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "file": "icons/check.png",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "icons/cross.png",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "icons/epiphany_k4.png",
+      "width": 79,
+      "height": 61
+    },
+    {
+      "file": "icons/eraser.png",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "icons/formation_column.png",
+      "width": 26,
+      "height": 26
+    },
+    {
+      "file": "icons/formation_column_selected.png",
+      "width": 26,
+      "height": 26
+    },
+    {
+      "file": "icons/formation_line.png",
+      "width": 26,
+      "height": 26
+    },
+    {
+      "file": "icons/formation_line_selected.png",
+      "width": 26,
+      "height": 26
+    },
+    {
+      "file": "icons/formation_wedge.png",
+      "width": 26,
+      "height": 26
+    },
+    {
+      "file": "icons/formation_wedge_selected.png",
+      "width": 26,
+      "height": 26
+    },
+    {
+      "file": "icons/grip.png",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "icons/icon_archive_cursor.png",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "icons/icon_archive_mouse.png",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "icons/next.png",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "icons/pencil.png",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "icons/previous.png",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "icons/sequence.png",
+      "width": 10,
+      "height": 12
+    },
+    {
+      "file": "markers/attack.png",
+      "width": 52,
+      "height": 16
+    },
+    {
+      "file": "markers/drop_empty.png",
+      "width": 96,
+      "height": 32
+    },
+    {
+      "file": "markers/drop_invalid.png",
+      "width": 96,
+      "height": 32
+    },
+    {
+      "file": "markers/drop_valid.png",
+      "width": 96,
+      "height": 32
+    },
+    {
+      "file": "markers/encircle_bottom.png",
+      "width": 164,
+      "height": 76
+    },
+    {
+      "file": "markers/encircle_top.png",
+      "width": 164,
+      "height": 76
+    },
+    {
+      "file": "markers/place.png",
+      "width": 16,
+      "height": 25
+    },
+    {
+      "file": "markers/retreat.png",
+      "width": 52,
+      "height": 16
+    },
+    {
+      "file": "markers/shadow.png",
+      "width": 96,
+      "height": 22
+    },
+    {
+      "file": "portraits/portrait_lidia_smirk.png",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "file": "portraits/portrait_lidia_strict.png",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "file": "portraits/portrait_student_calm.png",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "file": "portraits/portrait_student_surprised.png",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "file": "reader/glyph_yat.png",
+      "width": 10,
+      "height": 12
+    },
+    {
+      "file": "reader/highlight.png",
+      "width": 24,
+      "height": 16
+    },
+    {
+      "file": "reader/livonia_bookmark.png",
+      "width": 24,
+      "height": 30
+    },
+    {
+      "file": "reader/livonia_cover.png",
+      "width": 30,
+      "height": 37
+    },
+    {
+      "file": "reader/livonia_rule.png",
+      "width": 185,
+      "height": 9
+    },
+    {
+      "file": "reader/novgorod_bookmark.png",
+      "width": 24,
+      "height": 30
+    },
+    {
+      "file": "reader/novgorod_cover.png",
+      "width": 30,
+      "height": 37
+    },
+    {
+      "file": "reader/novgorod_rule.png",
+      "width": 185,
+      "height": 9
+    },
+    {
+      "file": "reader/open_book.png",
+      "width": 532,
+      "height": 258,
+      "position": [
+        54,
+        63
+      ],
+      "text_rects": [
+        [
+          98,
+          126,
+          207,
+          144
+        ],
+        [
+          345,
+          126,
+          207,
+          144
+        ]
+      ],
+      "line_step": 16
+    },
+    {
+      "file": "reader/underline.png",
+      "width": 32,
+      "height": 3
+    },
+    {
+      "file": "reader/veil.png",
+      "width": 24,
+      "height": 25
+    },
+    {
+      "file": "ui/action.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/action.tres"
+    },
+    {
+      "file": "ui/action_hover.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/action_hover.tres"
+    },
+    {
+      "file": "ui/action_pressed.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/action_pressed.tres"
+    },
+    {
+      "file": "ui/complete.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/complete.tres"
+    },
+    {
+      "file": "ui/correct.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/correct.tres"
+    },
+    {
+      "file": "ui/dialog.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/dialog.tres"
+    },
+    {
+      "file": "ui/disabled.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/disabled.tres"
+    },
+    {
+      "file": "ui/divider.png",
+      "width": 8,
+      "height": 20
+    },
+    {
+      "file": "ui/focus.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/focus.tres"
+    },
+    {
+      "file": "ui/hover.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/hover.tres"
+    },
+    {
+      "file": "ui/incorrect.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/incorrect.tres"
+    },
+    {
+      "file": "ui/livonia.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/livonia.tres"
+    },
+    {
+      "file": "ui/livonia_active.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/livonia_active.tres"
+    },
+    {
+      "file": "ui/normal.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/normal.tres"
+    },
+    {
+      "file": "ui/novgorod.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/novgorod.tres"
+    },
+    {
+      "file": "ui/novgorod_active.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/novgorod_active.tres"
+    },
+    {
+      "file": "ui/order.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/order.tres"
+    },
+    {
+      "file": "ui/pressed.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/pressed.tres"
+    },
+    {
+      "file": "ui/progress_rule.png",
+      "width": 175,
+      "height": 15
+    },
+    {
+      "file": "ui/rus.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/rus.tres"
+    },
+    {
+      "file": "ui/selected.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/selected.tres"
+    },
+    {
+      "file": "ui/step_active.png",
+      "width": 19,
+      "height": 19
+    },
+    {
+      "file": "ui/step_done.png",
+      "width": 19,
+      "height": 19
+    },
+    {
+      "file": "ui/step_pending.png",
+      "width": 19,
+      "height": 19
+    },
+    {
+      "file": "ui/tab_pointer.png",
+      "width": 15,
+      "height": 9
+    },
+    {
+      "file": "ui/title_diamond.png",
+      "width": 9,
+      "height": 9
+    },
+    {
+      "file": "ui/toolbar.png",
+      "width": 32,
+      "height": 24,
+      "patch_margins": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "style": "ui/toolbar.tres"
+    },
+    {
+      "file": "units/48/archers.png",
+      "width": 61,
+      "height": 50,
+      "state": "normal",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "units/48/archers_selected.png"
+    },
+    {
+      "file": "units/48/archers_selected.png",
+      "width": 61,
+      "height": 50,
+      "state": "selected",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "units/48/archers.png"
+    },
+    {
+      "file": "units/48/bishop.png",
+      "width": 61,
+      "height": 50,
+      "state": "normal",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "units/48/bishop_selected.png"
+    },
+    {
+      "file": "units/48/bishop_selected.png",
+      "width": 61,
+      "height": 50,
+      "state": "selected",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "units/48/bishop.png"
+    },
+    {
+      "file": "units/48/chud.png",
+      "width": 61,
+      "height": 50,
+      "state": "normal",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "units/48/chud_selected.png"
+    },
+    {
+      "file": "units/48/chud_selected.png",
+      "width": 61,
+      "height": 50,
+      "state": "selected",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "units/48/chud.png"
+    },
+    {
+      "file": "units/48/druzhina.png",
+      "width": 61,
+      "height": 50,
+      "state": "normal",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "units/48/druzhina_selected.png"
+    },
+    {
+      "file": "units/48/druzhina_selected.png",
+      "width": 61,
+      "height": 50,
+      "state": "selected",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "units/48/druzhina.png"
+    },
+    {
+      "file": "units/48/order.png",
+      "width": 61,
+      "height": 50,
+      "state": "normal",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "units/48/order_selected.png"
+    },
+    {
+      "file": "units/48/order_selected.png",
+      "width": 61,
+      "height": 50,
+      "state": "selected",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "units/48/order.png"
+    },
+    {
+      "file": "units/64/archers.png",
+      "width": 81,
+      "height": 66,
+      "state": "normal",
+      "anchor": [
+        40,
+        65
+      ],
+      "pair": "units/64/archers_selected.png"
+    },
+    {
+      "file": "units/64/archers_selected.png",
+      "width": 81,
+      "height": 66,
+      "state": "selected",
+      "anchor": [
+        40,
+        65
+      ],
+      "pair": "units/64/archers.png"
+    },
+    {
+      "file": "units/64/bishop.png",
+      "width": 81,
+      "height": 66,
+      "state": "normal",
+      "anchor": [
+        40,
+        65
+      ],
+      "pair": "units/64/bishop_selected.png"
+    },
+    {
+      "file": "units/64/bishop_selected.png",
+      "width": 81,
+      "height": 66,
+      "state": "selected",
+      "anchor": [
+        40,
+        65
+      ],
+      "pair": "units/64/bishop.png"
+    },
+    {
+      "file": "units/64/chud.png",
+      "width": 81,
+      "height": 66,
+      "state": "normal",
+      "anchor": [
+        40,
+        65
+      ],
+      "pair": "units/64/chud_selected.png"
+    },
+    {
+      "file": "units/64/chud_selected.png",
+      "width": 81,
+      "height": 66,
+      "state": "selected",
+      "anchor": [
+        40,
+        65
+      ],
+      "pair": "units/64/chud.png"
+    },
+    {
+      "file": "units/64/druzhina.png",
+      "width": 81,
+      "height": 66,
+      "state": "normal",
+      "anchor": [
+        40,
+        65
+      ],
+      "pair": "units/64/druzhina_selected.png"
+    },
+    {
+      "file": "units/64/druzhina_selected.png",
+      "width": 81,
+      "height": 66,
+      "state": "selected",
+      "anchor": [
+        40,
+        65
+      ],
+      "pair": "units/64/druzhina.png"
+    },
+    {
+      "file": "units/64/order.png",
+      "width": 81,
+      "height": 66,
+      "state": "normal",
+      "anchor": [
+        40,
+        65
+      ],
+      "pair": "units/64/order_selected.png"
+    },
+    {
+      "file": "units/64/order_selected.png",
+      "width": 81,
+      "height": 66,
+      "state": "selected",
+      "anchor": [
+        40,
+        65
+      ],
+      "pair": "units/64/order.png"
+    },
+    {
+      "file": "units/76/archers.png",
+      "width": 96,
+      "height": 78,
+      "state": "normal",
+      "anchor": [
+        48,
+        77
+      ],
+      "pair": "units/76/archers_selected.png"
+    },
+    {
+      "file": "units/76/archers_selected.png",
+      "width": 96,
+      "height": 78,
+      "state": "selected",
+      "anchor": [
+        48,
+        77
+      ],
+      "pair": "units/76/archers.png"
+    },
+    {
+      "file": "units/76/bishop.png",
+      "width": 96,
+      "height": 78,
+      "state": "normal",
+      "anchor": [
+        48,
+        77
+      ],
+      "pair": "units/76/bishop_selected.png"
+    },
+    {
+      "file": "units/76/bishop_selected.png",
+      "width": 96,
+      "height": 78,
+      "state": "selected",
+      "anchor": [
+        48,
+        77
+      ],
+      "pair": "units/76/bishop.png"
+    },
+    {
+      "file": "units/76/chud.png",
+      "width": 96,
+      "height": 78,
+      "state": "normal",
+      "anchor": [
+        48,
+        77
+      ],
+      "pair": "units/76/chud_selected.png"
+    },
+    {
+      "file": "units/76/chud_selected.png",
+      "width": 96,
+      "height": 78,
+      "state": "selected",
+      "anchor": [
+        48,
+        77
+      ],
+      "pair": "units/76/chud.png"
+    },
+    {
+      "file": "units/76/druzhina.png",
+      "width": 96,
+      "height": 78,
+      "state": "normal",
+      "anchor": [
+        48,
+        77
+      ],
+      "pair": "units/76/druzhina_selected.png"
+    },
+    {
+      "file": "units/76/druzhina_selected.png",
+      "width": 96,
+      "height": 78,
+      "state": "selected",
+      "anchor": [
+        48,
+        77
+      ],
+      "pair": "units/76/druzhina.png"
+    },
+    {
+      "file": "units/76/order.png",
+      "width": 96,
+      "height": 78,
+      "state": "normal",
+      "anchor": [
+        48,
+        77
+      ],
+      "pair": "units/76/order_selected.png"
+    },
+    {
+      "file": "units/76/order_selected.png",
+      "width": 96,
+      "height": 78,
+      "state": "selected",
+      "anchor": [
+        48,
+        77
+      ],
+      "pair": "units/76/order.png"
+    },
+    {
+      "file": "units/86/archers.png",
+      "width": 108,
+      "height": 88,
+      "state": "normal",
+      "anchor": [
+        54,
+        87
+      ],
+      "pair": "units/86/archers_selected.png"
+    },
+    {
+      "file": "units/86/archers_selected.png",
+      "width": 108,
+      "height": 88,
+      "state": "selected",
+      "anchor": [
+        54,
+        87
+      ],
+      "pair": "units/86/archers.png"
+    },
+    {
+      "file": "units/86/bishop.png",
+      "width": 108,
+      "height": 88,
+      "state": "normal",
+      "anchor": [
+        54,
+        87
+      ],
+      "pair": "units/86/bishop_selected.png"
+    },
+    {
+      "file": "units/86/bishop_selected.png",
+      "width": 108,
+      "height": 88,
+      "state": "selected",
+      "anchor": [
+        54,
+        87
+      ],
+      "pair": "units/86/bishop.png"
+    },
+    {
+      "file": "units/86/chud.png",
+      "width": 108,
+      "height": 88,
+      "state": "normal",
+      "anchor": [
+        54,
+        87
+      ],
+      "pair": "units/86/chud_selected.png"
+    },
+    {
+      "file": "units/86/chud_selected.png",
+      "width": 108,
+      "height": 88,
+      "state": "selected",
+      "anchor": [
+        54,
+        87
+      ],
+      "pair": "units/86/chud.png"
+    },
+    {
+      "file": "units/86/druzhina.png",
+      "width": 108,
+      "height": 88,
+      "state": "normal",
+      "anchor": [
+        54,
+        87
+      ],
+      "pair": "units/86/druzhina_selected.png"
+    },
+    {
+      "file": "units/86/druzhina_selected.png",
+      "width": 108,
+      "height": 88,
+      "state": "selected",
+      "anchor": [
+        54,
+        87
+      ],
+      "pair": "units/86/druzhina.png"
+    },
+    {
+      "file": "units/86/order.png",
+      "width": 108,
+      "height": 88,
+      "state": "normal",
+      "anchor": [
+        54,
+        87
+      ],
+      "pair": "units/86/order_selected.png"
+    },
+    {
+      "file": "units/86/order_selected.png",
+      "width": 108,
+      "height": 88,
+      "state": "selected",
+      "anchor": [
+        54,
+        87
+      ],
+      "pair": "units/86/order.png"
+    },
+    {
+      "file": "units/94/archers.png",
+      "width": 118,
+      "height": 96,
+      "state": "normal",
+      "anchor": [
+        59,
+        95
+      ],
+      "pair": "units/94/archers_selected.png"
+    },
+    {
+      "file": "units/94/archers_selected.png",
+      "width": 118,
+      "height": 96,
+      "state": "selected",
+      "anchor": [
+        59,
+        95
+      ],
+      "pair": "units/94/archers.png"
+    },
+    {
+      "file": "units/94/bishop.png",
+      "width": 118,
+      "height": 96,
+      "state": "normal",
+      "anchor": [
+        59,
+        95
+      ],
+      "pair": "units/94/bishop_selected.png"
+    },
+    {
+      "file": "units/94/bishop_selected.png",
+      "width": 118,
+      "height": 96,
+      "state": "selected",
+      "anchor": [
+        59,
+        95
+      ],
+      "pair": "units/94/bishop.png"
+    },
+    {
+      "file": "units/94/chud.png",
+      "width": 118,
+      "height": 96,
+      "state": "normal",
+      "anchor": [
+        59,
+        95
+      ],
+      "pair": "units/94/chud_selected.png"
+    },
+    {
+      "file": "units/94/chud_selected.png",
+      "width": 118,
+      "height": 96,
+      "state": "selected",
+      "anchor": [
+        59,
+        95
+      ],
+      "pair": "units/94/chud.png"
+    },
+    {
+      "file": "units/94/druzhina.png",
+      "width": 118,
+      "height": 96,
+      "state": "normal",
+      "anchor": [
+        59,
+        95
+      ],
+      "pair": "units/94/druzhina_selected.png"
+    },
+    {
+      "file": "units/94/druzhina_selected.png",
+      "width": 118,
+      "height": 96,
+      "state": "selected",
+      "anchor": [
+        59,
+        95
+      ],
+      "pair": "units/94/druzhina.png"
+    },
+    {
+      "file": "units/94/order.png",
+      "width": 118,
+      "height": 96,
+      "state": "normal",
+      "anchor": [
+        59,
+        95
+      ],
+      "pair": "units/94/order_selected.png"
+    },
+    {
+      "file": "units/94/order_selected.png",
+      "width": 118,
+      "height": 96,
+      "state": "selected",
+      "anchor": [
+        59,
+        95
+      ],
+      "pair": "units/94/order.png"
+    }
+  ],
+  "previews": [
+    "preview/01_positions.png",
+    "preview/02_formation.png",
+    "preview/03_battle.png",
+    "preview/04_scale.png",
+    "preview/05_novgorod.png",
+    "preview/06_livonia.png",
+    "preview/07_assets.png"
+  ]
+}

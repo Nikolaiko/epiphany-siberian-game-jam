@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://1s0hweale0n6"]
 
 [ext_resource type="Script" uid="uid://dlrc83dnkd8ya" path="res://minigames/letters_minigame/words_search_scene/word_search_scene.gd" id="1_16nc6"]
-[ext_resource type="Texture2D" uid="uid://dmxmmhtwxcd7u" path="res://assets/art/ui/archive_word_search/bg_archive_chronicle.png" id="1_gd1y2"]
+[ext_resource type="Texture2D" uid="uid://dmxmmhtwxcd7u" path="res://assets/art/backgrounds/bg_archive_chronicle.png" id="1_gd1y2"]
 [ext_resource type="Resource" uid="uid://coemnsmxwlkow" path="res://data/dialoges/archive_after_game.dialogue" id="2_e1rw8"]
 [ext_resource type="FontFile" uid="uid://bglj5ubpul8ap" path="res://assets/fonts/MrPixel.ttf" id="2_jqlbj"]
 [ext_resource type="Resource" uid="uid://bymx6e8rx7mqt" path="res://locations/archive/archive_dialog_visuals.tres" id="3_hujx0"]

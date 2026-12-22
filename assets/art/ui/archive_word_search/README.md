@@ -4,7 +4,7 @@
 
 ![Поиск двух слов и выделение третьего](preview/word_search_layout.png)
 
-Макет рассчитан на **640×360**. Все 20 игровых PNG лежат в `res://assets/art/ui/archive_word_search/` и его подпапках. В них нет надписей. Текст выводят узлы Godot со шрифтом [MrPixel.ttf](../../../fonts/MrPixel.ttf). В папке `preview/` лежат только примеры сборки.
+Макет рассчитан на **640×360**. [Фон раскрытой книги](../../backgrounds/bg_archive_chronicle.png) лежит в `res://assets/art/backgrounds/`, остальные 19 игровых PNG — в подпапках `res://assets/art/ui/archive_word_search/`. В них нет надписей. Текст выводят узлы Godot со шрифтом [MrPixel.ttf](../../../fonts/MrPixel.ttf). В папке `preview/` лежат только примеры сборки.
 
 ## 1. Собери экран в Godot
 
@@ -42,7 +42,7 @@ ArchiveWordSearch (Control, Full Rect)
 
 | Узел | X, Y | Размер | Ресурс или текст |
 |---|---|---|---|
-| Book | 0, 0 | 640×360 | `bg_archive_chronicle.png` |
+| Book | 0, 0 | 640×360 | `../../backgrounds/bg_archive_chronicle.png` |
 | ChronicleTitle | 90, 29 | 216×26 | Летопись 1242 года |
 | ChronicleOrnament | 106, 55 | 185×9 | `panels/ui_archive_ornament.png` |
 | Frame | 97, 67 | 203×203 | `panels/ui_archive_grid_frame.png` |
@@ -154,7 +154,7 @@ ArchiveWordSearch (Control, Full Rect)
 
 [chronicle.aseprite](source/chronicle.aseprite) — фон без надписей. [preview_text.aseprite](source/preview_text.aseprite) — три кадра с демонстрационным текстом MrPixel. Остальные документы Aseprite сгруппированы по типам элементов и содержат теги состояний.
 
-Из корня проекта можно повторить экспорт. Команда перезапишет PNG, манифест и производные документы Aseprite в этой папке. Для постоянных изменений правь [generate.lua](source/generate.lua) или два входных документа выше. Для подписей на обзорном листе используется [демонстрационный шрифт блокнота](../notebook/source/preview_font.lua).
+Из корня проекта можно повторить экспорт. Команда перезапишет фон в `assets/art/backgrounds/`, а также PNG, манифест и производные документы Aseprite в этой папке. Для постоянных изменений правь [generate.lua](source/generate.lua) или два входных документа выше. Для подписей на обзорном листе используется [демонстрационный шрифт блокнота](../notebook/source/preview_font.lua).
 
 ```sh
 /Applications/Aseprite.app/Contents/MacOS/aseprite --batch \

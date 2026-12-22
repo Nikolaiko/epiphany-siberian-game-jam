@@ -1,5 +1,5 @@
 {"base_viewport":[640,360],"palette":"Resurrect 64","text_in_textures":false,"assets":[
-{"file":"bg_archive_chronicle.png","width":640,"height":360,"group":"background","state":"default"},
+{"file":"../../backgrounds/bg_archive_chronicle.png","width":640,"height":360,"group":"background","state":"default"},
 {"file":"panels/ui_archive_ornament.png","width":185,"height":9,"group":"ornament","state":"default"},
 {"file":"panels/ui_archive_grid_frame.png","width":203,"height":203,"group":"frame","state":"default"},
 {"file":"cells/ui_archive_cell_normal.png","width":32,"height":32,"group":"cells","state":"normal"},

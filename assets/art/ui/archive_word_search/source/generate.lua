@@ -69,7 +69,7 @@ end
 for it in rgb:pixels() do
   book:drawPixel(it.x,it.y,assert(allowed[it()],'Check chronicle palette'))
 end
-save('bg_archive_chronicle',book,'background')
+save('../../backgrounds/bg_archive_chronicle',book,'background')
 
 local ornament=image(185,9)
 rect(ornament,1,4,183,1,ochre)
