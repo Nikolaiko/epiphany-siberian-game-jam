@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://bb6i4kp12aj02"]
 
 [ext_resource type="Script" uid="uid://81awsrxkjgvp" path="res://minigames/battle_reconstruction_minigame/battle_reconstruction_minigame.gd" id="1_battle"]
+[ext_resource type="Texture2D" uid="uid://tdtg1gpvxw0j" path="res://assets/art/backgrounds/bg_lake.png" id="2_l5xwe"]
+[ext_resource type="PackedScene" uid="uid://bnh47qnqle8p6" path="res://ui/dialog_box/dialog_box.tscn" id="3_1qf2x"]
 
 [node name="BattleReconstructionMinigame" type="Control" unique_id=597962598]
 layout_mode = 3
@@ -10,3 +12,19 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_battle")
+
+[node name="Container" type="MarginContainer" parent="." unique_id=1290859554]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="TextureRect" parent="Container" unique_id=1057511161]
+layout_mode = 2
+texture = ExtResource("2_l5xwe")
+
+[node name="DialogBox" parent="." unique_id=456256347 instance=ExtResource("3_1qf2x")]
+visible = false
+layout_mode = 1
