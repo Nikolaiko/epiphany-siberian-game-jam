@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="ChronicleText" format=3 uid="uid://ccp8a7j6k6t76"]
+
+[ext_resource type="Script" uid="uid://ciciwhkyek6fw" path="res://data/chronicle_text.gd" id="1_text"]
+[ext_resource type="Script" uid="uid://b01tqcpigkl0e" path="res://data/chronicle_page.gd" id="2_page"]
+[ext_resource type="Texture2D" uid="uid://ciha4lonvipag" path="res://assets/art/ui/battle-reconstruction/ui_livonia_bookmark.png" id="3_bookmark"]
+[ext_resource type="Texture2D" uid="uid://r5kj43mfpf24" path="res://assets/art/ui/battle-reconstruction/ui_livonia_rule.png" id="4_rule"]
+
+[sub_resource type="Resource" id="Page_1"]
+script = ExtResource("2_page")
+heading = "Перед боем"
+translation = "Дерптский епископ велел своим людям спешить к войску братьев, чтобы сразиться с русскими. Они без промедления пришли на помощь, но привели слишком мало воинов."
+
+[sub_resource type="Resource" id="Page_2"]
+script = ExtResource("2_page")
+heading = "Первый удар"
+translation = "Братьев тоже было мало. Всё же они вместе решили напасть на русских. У тех было много стрелков. Встав перед войском князя, они храбро отбили первый натиск."
+
+[sub_resource type="Resource" id="Page_3"]
+script = ExtResource("2_page")
+heading = "В окружении"
+translation = "Видно было, как отряд братьев пробил строй стрелков. Слышен был звон мечей, трещали шлемы. С обеих сторон мёртвые падали на траву. Войско братьев окружили."
+
+[sub_resource type="Resource" id="Page_4"]
+script = ExtResource("2_page")
+heading = "Исход битвы"
+translation = "Братья стойко сражались, но их одолели. Чтобы спастись, часть дерптцев вышла из боя. Из братьев 20 погибли, а 6 попали в плен. Так закончилась битва."
+
+[resource]
+script = ExtResource("1_text")
+initial = "Л"
+accent = Color(0.086275, 0.352941, 0.298039, 1)
+bookmark = ExtResource("3_bookmark")
+divider = ExtResource("4_rule")
+pages = Array[ExtResource("2_page")]([SubResource("Page_1"), SubResource("Page_2"), SubResource("Page_3"), SubResource("Page_4")])

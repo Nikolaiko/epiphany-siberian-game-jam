@@ -1,0 +1,240 @@
+[gd_scene format=3 uid="uid://8b743u1no0e7"]
+
+[ext_resource type="Script" uid="uid://dl2iqiu5pbw42" path="res://minigames/battle_reconstruction_minigame/subviews/chronicle_reader/chronicle_reader.gd" id="1_reader"]
+[ext_resource type="PackedScene" uid="uid://oeea71p2151g" path="res://minigames/battle_reconstruction_minigame/subviews/chronicle_reader/chronicle_page_view.tscn" id="2_page"]
+[ext_resource type="FontFile" uid="uid://bglj5ubpul8ap" path="res://assets/fonts/MrPixel.ttf" id="3_font"]
+[ext_resource type="Resource" uid="uid://dek68r0gi6c0v" path="res://data/chronicles/novgorod.tres" id="4_default"]
+[ext_resource type="Texture2D" uid="uid://womja1w6c2ho" path="res://assets/art/ui/battle-reconstruction/ui_open_book.png" id="open_book"]
+[ext_resource type="Texture2D" uid="uid://bifn7lc046x7h" path="res://assets/art/ui/battle-reconstruction/ui_previous.png" id="previous"]
+[ext_resource type="Texture2D" uid="uid://dktws6h7cvii8" path="res://assets/art/ui/battle-reconstruction/ui_next.png" id="next"]
+[ext_resource type="Texture2D" uid="uid://0y4vfngpbvsl" path="res://assets/art/ui/battle-reconstruction/ui_normal.png" id="normal"]
+[ext_resource type="Texture2D" uid="uid://vv71oyyuan74" path="res://assets/art/ui/battle-reconstruction/ui_hover.png" id="hover"]
+[ext_resource type="Texture2D" uid="uid://h5d0hbb1r6yw" path="res://assets/art/ui/battle-reconstruction/ui_pressed.png" id="pressed"]
+[ext_resource type="Texture2D" uid="uid://c47l8bn5sgs8x" path="res://assets/art/ui/battle-reconstruction/ui_disabled.png" id="disabled"]
+[ext_resource type="Texture2D" uid="uid://gs37jggqs4y2" path="res://assets/art/ui/battle-reconstruction/ui_action.png" id="action"]
+[ext_resource type="Texture2D" uid="uid://fb84g6xf54si" path="res://assets/art/ui/battle-reconstruction/ui_action_hover.png" id="action_hover"]
+[ext_resource type="Texture2D" uid="uid://csbjkmuhfr10p" path="res://assets/art/ui/battle-reconstruction/ui_action_pressed.png" id="action_pressed"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBox_normal"]
+texture = ExtResource("normal")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBox_hover"]
+texture = ExtResource("hover")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBox_pressed"]
+texture = ExtResource("pressed")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBox_disabled"]
+texture = ExtResource("disabled")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBox_action"]
+texture = ExtResource("action")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBox_action_hover"]
+texture = ExtResource("action_hover")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBox_action_pressed"]
+texture = ExtResource("action_pressed")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_modes"]
+resource_local_to_scene = true
+
+[sub_resource type="Theme" id="Theme_reader"]
+default_font = ExtResource("3_font")
+default_font_size = 12
+Label/colors/font_color = Color(0.180392, 0.133333, 0.184314, 1)
+Button/colors/font_color = Color(0.992157, 0.796078, 0.690196, 1)
+Button/colors/font_focus_color = Color(0.992157, 0.796078, 0.690196, 1)
+Button/colors/icon_disabled_color = Color(1, 1, 1, 0.35)
+Button/styles/normal = SubResource("StyleBox_normal")
+Button/styles/hover = SubResource("StyleBox_hover")
+Button/styles/pressed = SubResource("StyleBox_pressed")
+Button/styles/disabled = SubResource("StyleBox_disabled")
+ReadingMode/base_type = &"Button"
+ReadingMode/font_sizes/font_size = 11
+ReadingMode/styles/pressed = SubResource("StyleBox_action")
+ReadingMode/styles/hover_pressed = SubResource("StyleBox_action")
+
+[node name="ChronicleReader" type="ColorRect" unique_id=630231814]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_force_pass_scroll_events = false
+theme = SubResource("Theme_reader")
+color = Color(0.180392, 0.133333, 0.184314, 0.64)
+script = ExtResource("1_reader")
+initial_book = ExtResource("4_default")
+
+[node name="Footer" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 285.0
+offset_right = 640.0
+offset_bottom = 360.0
+mouse_filter = 2
+color = Color(0.180392, 0.133333, 0.184314, 1)
+
+[node name="Book" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 63.0
+offset_right = 586.0
+offset_bottom = 321.0
+mouse_filter = 2
+texture = ExtResource("open_book")
+
+[node name="Bookmark" type="TextureRect" parent="Book"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 220.0
+offset_top = 7.0
+offset_right = 244.0
+offset_bottom = 37.0
+mouse_filter = 2
+
+[node name="Initial" type="Label" parent="Book/Bookmark"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 0.0
+offset_top = 2.0
+offset_right = 22.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(0.992157, 0.796078, 0.690196, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LeftPage" parent="Book" instance=ExtResource("2_page")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 44.0
+offset_top = 25.0
+offset_right = 251.0
+offset_bottom = 221.0
+
+[node name="RightPage" parent="Book" instance=ExtResource("2_page")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 291.0
+offset_top = 25.0
+offset_right = 498.0
+offset_bottom = 221.0
+
+[node name="Caption" type="Label" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 44.0
+offset_top = 321.0
+offset_right = 159.0
+offset_bottom = 351.0
+theme_override_colors/font_color = Color(0.992157, 0.796078, 0.690196, 1)
+text = "Перевод"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ReadingModes" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 10.0
+offset_top = 321.0
+offset_right = 200.0
+offset_bottom = 352.0
+theme_override_constants/separation = 1
+
+[node name="Original" type="Button" parent="ReadingModes"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_type_variation = &"ReadingMode"
+toggle_mode = true
+button_group = SubResource("ButtonGroup_modes")
+text = "Оригинал"
+
+[node name="Translation" type="Button" parent="ReadingModes"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_type_variation = &"ReadingMode"
+toggle_mode = true
+button_pressed = true
+button_group = SubResource("ButtonGroup_modes")
+text = "Перевод"
+
+[node name="Previous" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 212.0
+offset_top = 321.0
+offset_right = 244.0
+offset_bottom = 352.0
+mouse_default_cursor_shape = 2
+icon = ExtResource("previous")
+icon_alignment = 1
+
+[node name="BackToMap" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 252.0
+offset_top = 321.0
+offset_right = 388.0
+offset_bottom = 352.0
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBox_action")
+theme_override_styles/hover = SubResource("StyleBox_action_hover")
+theme_override_styles/pressed = SubResource("StyleBox_action_pressed")
+text = "К карте"
+
+[node name="Next" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 396.0
+offset_top = 321.0
+offset_right = 428.0
+offset_bottom = 352.0
+mouse_default_cursor_shape = 2
+icon = ExtResource("next")
+icon_alignment = 1
+
+[node name="Counter" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 451.0
+offset_top = 321.0
+offset_right = 588.0
+offset_bottom = 351.0
+theme_override_colors/font_color = Color(0.992157, 0.796078, 0.690196, 1)
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://qceeqsn21fi0"
+path="res://.godot/imported/yat.fnt-3880d8ce90a8001f18df33746d188443.fontdata"
+
+[deps]
+
+source_file="res://assets/fonts/yat.fnt"
+dest_files=["res://.godot/imported/yat.fnt-3880d8ce90a8001f18df33746d188443.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

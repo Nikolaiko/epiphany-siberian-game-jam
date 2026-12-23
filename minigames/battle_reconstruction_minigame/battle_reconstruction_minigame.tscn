@@ -3,6 +3,13 @@
 [ext_resource type="Script" uid="uid://81awsrxkjgvp" path="res://minigames/battle_reconstruction_minigame/battle_reconstruction_minigame.gd" id="1_battle"]
 [ext_resource type="Texture2D" uid="uid://tdtg1gpvxw0j" path="res://assets/art/backgrounds/bg_lake.png" id="2_l5xwe"]
 [ext_resource type="PackedScene" uid="uid://bnh47qnqle8p6" path="res://ui/dialog_box/dialog_box.tscn" id="3_1qf2x"]
+[ext_resource type="PackedScene" uid="uid://8b743u1no0e7" path="res://minigames/battle_reconstruction_minigame/subviews/chronicle_reader/chronicle_reader.tscn" id="3_reader"]
+[ext_resource type="Resource" uid="uid://dek68r0gi6c0v" path="res://data/chronicles/novgorod.tres" id="5_novgorod_text"]
+[ext_resource type="Resource" uid="uid://ccp8a7j6k6t76" path="res://data/chronicles/livonia.tres" id="6_livonia_text"]
+[ext_resource type="PackedScene" uid="uid://ch5518vd86jci" path="res://minigames/battle_reconstruction_minigame/subviews/chronicle_button/chronicle_button.tscn" id="4_chronicle"]
+[ext_resource type="Texture2D" uid="uid://bx7k6qe47s0g1" path="res://assets/art/ui/battle-reconstruction/ui_livonia.png" id="8_livonia"]
+[ext_resource type="Texture2D" uid="uid://c6huuh31rmw8g" path="res://assets/art/ui/battle-reconstruction/ui_livonia_active.png" id="9_livonia_active"]
+[ext_resource type="Texture2D" uid="uid://b8vme7t20slco" path="res://assets/art/ui/battle-reconstruction/ui_livonia_cover.png" id="10_livonia_cover"]
 
 [node name="BattleReconstructionMinigame" type="Control" unique_id=597962598]
 layout_mode = 3
@@ -12,19 +19,51 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_battle")
+novgorod = ExtResource("5_novgorod_text")
+livonia = ExtResource("6_livonia_text")
 
-[node name="Container" type="MarginContainer" parent="." unique_id=1290859554]
+[node name="Background" type="TextureRect" parent="." unique_id=1057511161]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-
-[node name="Background" type="TextureRect" parent="Container" unique_id=1057511161]
-layout_mode = 2
+mouse_filter = 2
 texture = ExtResource("2_l5xwe")
+expand_mode = 1
 
 [node name="DialogBox" parent="." unique_id=456256347 instance=ExtResource("3_1qf2x")]
 visible = false
 layout_mode = 1
+
+[node name="OpenedBook" parent="." unique_id=630231814 instance=ExtResource("3_reader")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+
+[node name="NovgorodButton" parent="." unique_id=666057992 instance=ExtResource("4_chronicle")]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 12.0
+offset_top = 12.0
+offset_right = 180.0
+offset_bottom = 59.0
+
+[node name="LivoniaButton" parent="." unique_id=1375619495 instance=ExtResource("4_chronicle")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -179.0
+offset_top = 12.0
+offset_right = -11.0
+offset_bottom = 59.0
+grow_horizontal = 0
+text = "Ливонская
+хроника"
+icon = ExtResource("10_livonia_cover")
+initial = "Л"
+normal_texture = ExtResource("8_livonia")
+active_texture = ExtResource("9_livonia_active")

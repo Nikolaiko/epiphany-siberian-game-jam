@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="ChronicleText" format=3 uid="uid://dek68r0gi6c0v"]
+
+[ext_resource type="Script" uid="uid://ciciwhkyek6fw" path="res://data/chronicle_text.gd" id="1_text"]
+[ext_resource type="Script" uid="uid://b01tqcpigkl0e" path="res://data/chronicle_page.gd" id="2_page"]
+[ext_resource type="Texture2D" uid="uid://ck4ns4hn6kta7" path="res://assets/art/ui/battle-reconstruction/ui_novgorod_bookmark.png" id="3_bookmark"]
+[ext_resource type="Texture2D" uid="uid://dpapy2mrr057k" path="res://assets/art/ui/battle-reconstruction/ui_novgorod_rule.png" id="4_rule"]
+
+[sub_resource type="Resource" id="Page_1"]
+script = ExtResource("2_page")
+heading = "На Узмени"
+translation = "Князь вернулся к озеру. Немцы и чудь пошли следом. Увидев это, князь Александр и новгородцы выстроили полк на Чудском озере, на Узмени, у Вороньего камня."
+original = "…князь Олександръ и Новгородци, поставиша полкъ на Чюдьскомъ озерѣ, на Узмени, у Воронѣя камени…"
+
+[sub_resource type="Resource" id="Page_2"]
+script = ExtResource("2_page")
+heading = "На льду"
+translation = "И напали на полк немцы и чудь, и пробились «свиньёй» сквозь полк. И была тут великая сеча с немцами и чудью."
+original = "И наѣхаша на полкъ Нѣмци и Чюдь, и прошибошася свиньею сквозѣ полкъ…"
+
+[sub_resource type="Resource" id="Page_3"]
+script = ExtResource("2_page")
+heading = "Погоня"
+translation = "Немцы там пали, а чудь обратилась в бегство. Гнали их и били семь вёрст по льду, до Суболичского берега."
+original = "…Чюдь даша плеча; и, гоняче, биша ихъ на 7-ми верстъ по леду до Суболичьскаго берега…"
+
+[sub_resource type="Resource" id="Page_4"]
+script = ExtResource("2_page")
+heading = "После боя"
+translation = "И пало чуди без счёта, а немцев — 400. Ещё 50 взяли в плен и привели в Новгород. Сражались же 5 апреля, в субботу."
+original = "…паде Чюди бесчисла, а Нѣмецъ 400, а 50 руками яша…"
+
+[resource]
+script = ExtResource("1_text")
+initial = "Н"
+accent = Color(0.431373, 0.152941, 0.152941, 1)
+bookmark = ExtResource("3_bookmark")
+divider = ExtResource("4_rule")
+pages = Array[ExtResource("2_page")]([SubResource("Page_1"), SubResource("Page_2"), SubResource("Page_3"), SubResource("Page_4")])

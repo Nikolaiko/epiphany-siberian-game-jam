@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://oeea71p2151g"]
+
+[ext_resource type="FontFile" uid="uid://bglj5ubpul8ap" path="res://assets/fonts/MrPixel.ttf" id="1_font"]
+[ext_resource type="FontFile" uid="uid://qceeqsn21fi0" path="res://assets/fonts/yat.fnt" id="2_yat"]
+
+[sub_resource type="FontVariation" id="Font_chronicle"]
+base_font = ExtResource("1_font")
+fallbacks = Array[Font]([ExtResource("2_yat")])
+
+[node name="Page" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 207.0
+offset_bottom = 196.0
+mouse_filter = 2
+
+[node name="Heading" type="Label" parent="."]
+layout_mode = 0
+offset_left = -7.0
+offset_top = -3.0
+offset_right = 201.0
+offset_bottom = 21.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 15
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Divider" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 22.0
+offset_right = 190.0
+offset_bottom = 31.0
+mouse_filter = 2
+
+[node name="Body" type="Label" parent="."]
+layout_mode = 0
+offset_top = 36.0
+offset_right = 207.0
+offset_bottom = 180.0
+theme_override_fonts/font = SubResource("Font_chronicle")
+theme_override_constants/line_spacing = -4
+autowrap_mode = 2
+
+[node name="Number" type="Label" parent="."]
+layout_mode = 0
+offset_left = 82.0
+offset_top = 176.0
+offset_right = 112.0
+offset_bottom = 196.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 11
+horizontal_alignment = 1
+vertical_alignment = 1

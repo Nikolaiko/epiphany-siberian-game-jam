@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://ch5518vd86jci"]
+
+[ext_resource type="Script" uid="uid://c2qi2uhe6s27s" path="res://minigames/battle_reconstruction_minigame/subviews/chronicle_button/chronicle_button.gd" id="1_button"]
+[ext_resource type="FontFile" uid="uid://bglj5ubpul8ap" path="res://assets/fonts/MrPixel.ttf" id="4_font"]
+[ext_resource type="Texture2D" uid="uid://d3y38sm1xaxn0" path="res://assets/art/ui/battle-reconstruction/ui_novgorod.png" id="5_novgorod"]
+[ext_resource type="Texture2D" uid="uid://cnis3xdsxno52" path="res://assets/art/ui/battle-reconstruction/ui_novgorod_active.png" id="6_novgorod_active"]
+[ext_resource type="Texture2D" uid="uid://bgrfmtooxxl4l" path="res://assets/art/ui/battle-reconstruction/ui_novgorod_cover.png" id="7_novgorod_cover"]
+[ext_resource type="Texture2D" uid="uid://r84aoljnqj4r" path="res://assets/art/ui/battle-reconstruction/ui_tab_pointer.png" id="8_pointer"]
+
+[sub_resource type="Theme" id="Theme_chronicles"]
+resource_local_to_scene = true
+default_font = ExtResource("4_font")
+default_font_size = 12
+Button/colors/font_color = Color(0.992157, 0.796078, 0.690196, 1)
+Button/colors/font_focus_color = Color(0.992157, 0.796078, 0.690196, 1)
+Button/colors/font_hover_color = Color(1, 1, 1, 1)
+Button/colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+Button/colors/font_pressed_color = Color(0.984314, 0.72549, 0.329412, 1)
+Button/constants/h_separation = 0
+Button/constants/line_spacing = -5
+Label/colors/font_color = Color(0.992157, 0.796078, 0.690196, 1)
+
+[node name="ChronicleButton" type="Button"]
+custom_minimum_size = Vector2(168, 47)
+layout_mode = 3
+anchors_preset = 0
+mouse_default_cursor_shape = 2
+theme = SubResource("Theme_chronicles")
+toggle_mode = true
+text = "Новгородская
+летопись"
+icon = ExtResource("7_novgorod_cover")
+script = ExtResource("1_button")
+initial = "Н"
+normal_texture = ExtResource("5_novgorod")
+active_texture = ExtResource("6_novgorod_active")
+
+[node name="Initial" type="Label" parent="."]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 8.0
+offset_right = 39.0
+offset_bottom = 28.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Pointer" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -7.0
+offset_top = -4.0
+offset_right = 8.0
+offset_bottom = 5.0
+mouse_filter = 2
+texture = ExtResource("8_pointer")
+
+[connection signal="toggled" from="." to="Pointer" method="set_visible"]
