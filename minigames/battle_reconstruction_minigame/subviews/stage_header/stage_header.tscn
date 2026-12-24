@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://c82cfgyorchd1"]
+
+[ext_resource type="Script" uid="uid://djy6l4iy6irab" path="res://minigames/battle_reconstruction_minigame/subviews/stage_header/stage_header.gd" id="1_header"]
+[ext_resource type="FontFile" uid="uid://bglj5ubpul8ap" path="res://assets/fonts/MrPixel.ttf" id="2_font"]
+[ext_resource type="Texture2D" uid="uid://djjdbsajfjxku" path="res://assets/art/ui/battle-reconstruction/ui_title_diamond.png" id="3_diamond"]
+[ext_resource type="Texture2D" uid="uid://rrfx41547fgm" path="res://assets/art/ui/battle-reconstruction/ui_progress_rule.png" id="4_rule"]
+[ext_resource type="Texture2D" uid="uid://bho1rysy3inxs" path="res://assets/art/ui/battle-reconstruction/ui_step_active.png" id="5_active"]
+[ext_resource type="Texture2D" uid="uid://dpc6t8kan5jeo" path="res://assets/art/ui/battle-reconstruction/ui_step_done.png" id="6_done"]
+[ext_resource type="Texture2D" uid="uid://cj8l5u506e78d" path="res://assets/art/ui/battle-reconstruction/ui_step_pending.png" id="7_pending"]
+
+[node name="StageHeader" type="Control"]
+custom_minimum_size = Vector2(280, 48)
+layout_mode = 3
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -140.0
+offset_top = 12.0
+offset_right = 140.0
+offset_bottom = 60.0
+grow_horizontal = 2
+mouse_filter = 2
+script = ExtResource("1_header")
+active_texture = ExtResource("5_active")
+done_texture = ExtResource("6_done")
+pending_texture = ExtResource("7_pending")
+
+[node name="Heading" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 1.0
+offset_bottom = 31.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_constants/separation = 9
+alignment = 1
+
+[node name="LeftDiamond" type="TextureRect" parent="Heading"]
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("3_diamond")
+
+[node name="Title" type="Label" parent="Heading"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.215686, 0.305882, 0.290196, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 17
+vertical_alignment = 1
+
+[node name="RightDiamond" type="TextureRect" parent="Heading"]
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("3_diamond")
+
+[node name="ProgressBar" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -87.0
+offset_top = -19.0
+offset_right = 88.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="Line" type="TextureRect" parent="ProgressBar"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_rule")
+stretch_mode = 3
+
+[node name="Steps" type="HBoxContainer" parent="ProgressBar"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_right = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/separation = 0
+
+[node name="Step1" type="TextureRect" parent="ProgressBar/Steps"]
+layout_mode = 2
+size_flags_horizontal = 6
+mouse_filter = 2
+texture = ExtResource("5_active")
+stretch_mode = 3
+
+[node name="Step2" type="TextureRect" parent="ProgressBar/Steps"]
+layout_mode = 2
+size_flags_horizontal = 6
+mouse_filter = 2
+texture = ExtResource("7_pending")
+stretch_mode = 3
+
+[node name="Step3" type="TextureRect" parent="ProgressBar/Steps"]
+layout_mode = 2
+size_flags_horizontal = 6
+mouse_filter = 2
+texture = ExtResource("7_pending")
+stretch_mode = 3
+
+[node name="Step4" type="TextureRect" parent="ProgressBar/Steps"]
+layout_mode = 2
+size_flags_horizontal = 6
+mouse_filter = 2
+texture = ExtResource("7_pending")
+stretch_mode = 3
