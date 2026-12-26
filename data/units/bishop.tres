@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://c5cg1vjjontl0"]
+
+[ext_resource type="Script" uid="uid://bbm1gx8od0o2b" path="res://data/unit_data.gd" id="1_f6nof"]
+[ext_resource type="Texture2D" uid="uid://bduhtalwcpu4b" path="res://assets/art/ui/battle-reconstruction/units/ui_bishop_selected.png" id="2_mvuba"]
+[ext_resource type="Texture2D" uid="uid://cthxsnc2rq7kn" path="res://assets/art/ui/battle-reconstruction/units/ui_bishop.png" id="3_vupps"]
+
+[resource]
+script = ExtResource("1_f6nof")
+type = 1
+title = "Воины епископа"
+texture = ExtResource("3_vupps")
+selected_texture = ExtResource("2_mvuba")

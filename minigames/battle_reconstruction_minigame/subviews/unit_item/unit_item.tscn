@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://ufe8wwm5yqw4"]
+
+[ext_resource type="Script" uid="uid://dwrkj2hxg7msk" path="res://minigames/battle_reconstruction_minigame/subviews/unit_item/unit_item.gd" id="1_6wgl2"]
+[ext_resource type="PackedScene" uid="uid://bpelldbqgo4pk" path="res://minigames/battle_reconstruction_minigame/subviews/unit_scene/unit_scene.tscn" id="1_fb5sl"]
+[ext_resource type="FontFile" uid="uid://bglj5ubpul8ap" path="res://assets/fonts/MrPixel.ttf" id="3_dcgts"]
+
+[node name="UnitItem" type="VBoxContainer" unique_id=323377259]
+size_flags_horizontal = 3
+script = ExtResource("1_6wgl2")
+
+[node name="UnitScene" parent="." unique_id=783621733 instance=ExtResource("1_fb5sl")]
+layout_mode = 2
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="." unique_id=113053097]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.99215686, 0.79607844, 0.6901961, 1)
+theme_override_fonts/font = ExtResource("3_dcgts")
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
+vertical_alignment = 1

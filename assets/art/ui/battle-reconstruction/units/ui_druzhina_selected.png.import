@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bfelwqfy34iv0"
-path="res://.godot/imported/chud_selected.png-ba1dce8efb794713e3ef5a416c362acd.ctex"
+uid="uid://dgv8pkjwdv86o"
+path="res://.godot/imported/ui_druzhina_selected.png-1bdde56621adfff00804510cb0369969.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/style-test/k4-battle-reconstruction/units/48/chud_selected.png"
-dest_files=["res://.godot/imported/chud_selected.png-ba1dce8efb794713e3ef5a416c362acd.ctex"]
+source_file="res://assets/art/ui/battle-reconstruction/units/ui_druzhina_selected.png"
+dest_files=["res://.godot/imported/ui_druzhina_selected.png-1bdde56621adfff00804510cb0369969.ctex"]
 
 [params]
 

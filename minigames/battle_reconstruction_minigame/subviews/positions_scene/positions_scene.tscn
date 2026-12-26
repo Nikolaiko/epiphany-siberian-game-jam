@@ -1,13 +1,16 @@
 [gd_scene format=3 uid="uid://b5trnmk0xcohl"]
 
+[ext_resource type="Script" uid="uid://cqpx6kg7vvhfv" path="res://minigames/battle_reconstruction_minigame/subviews/positions_scene/position_scene.gd" id="1_cyytq"]
 [ext_resource type="Texture2D" uid="uid://bfhny8xl1cld1" path="res://assets/art/ui/battle-reconstruction/ui_drop_empty.png" id="1_dh3mt"]
+[ext_resource type="PackedScene" uid="uid://bpelldbqgo4pk" path="res://minigames/battle_reconstruction_minigame/subviews/unit_scene/unit_scene.tscn" id="2_l3ie4"]
+[ext_resource type="Texture2D" uid="uid://dcoeqscgqco6u" path="res://assets/art/ui/battle-reconstruction/ui_check.png" id="3_check"]
 
 [node name="PositionScene" type="Control" unique_id=1863121588]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 96.0
 offset_bottom = 32.0
-mouse_filter = 2
+script = ExtResource("1_cyytq")
 
 [node name="Background" type="TextureRect" parent="." unique_id=1087134147]
 layout_mode = 1
@@ -22,3 +25,21 @@ stretch_mode = 2
 
 [node name="Position" type="Marker2D" parent="." unique_id=1973025669]
 position = Vector2(48, 16)
+
+[node name="UnitScene" parent="." unique_id=783621733 instance=ExtResource("2_l3ie4")]
+visible = false
+layout_mode = 0
+
+[node name="ResultIcon" type="TextureRect" parent="UnitScene" unique_id=1579956826]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -6.0
+offset_right = 10.0
+offset_bottom = 16.0
+grow_horizontal = 0
+mouse_filter = 2
+texture = ExtResource("3_check")

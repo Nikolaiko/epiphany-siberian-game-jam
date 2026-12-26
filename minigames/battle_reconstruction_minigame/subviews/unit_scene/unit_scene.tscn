@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bpelldbqgo4pk"]
+
+[ext_resource type="Script" uid="uid://doueyowrk6313" path="res://minigames/battle_reconstruction_minigame/subviews/unit_scene/unit_scene.gd" id="1_8u071"]
+
+[node name="UnitScene" type="TextureRect" unique_id=783621733]
+offset_right = 40.0
+offset_bottom = 40.0
+size_flags_horizontal = 4
+script = ExtResource("1_8u071")

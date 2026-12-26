@@ -214,7 +214,11 @@ local all={}
 local function save(name)
  local s=sprite(img)
  assert(s.width==img.width and s.height==img.height)
- s:saveCopyAs(d..name..'.png')
+ local path=name:gsub('^units/48/', '../../ui/battle-reconstruction/units/ui_')
+ if name=='icons/check' or name=='icons/cross' then
+  path=name:gsub('^icons/', '../../ui/battle-reconstruction/ui_')
+ end
+ s:saveCopyAs(d..path..'.png')
  s:close()
  all[name]=img:clone()
 end

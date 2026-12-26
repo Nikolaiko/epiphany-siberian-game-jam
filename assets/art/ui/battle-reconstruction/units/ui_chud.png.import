@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bduhtalwcpu4b"
-path="res://.godot/imported/bishop_selected.png-98d3aa31d09391692de1cfb4b4b0aebe.ctex"
+uid="uid://b412p2ew2iwhc"
+path="res://.godot/imported/ui_chud.png-f63de0b0ed1a9e4d66255e5c45cf554c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/style-test/k4-battle-reconstruction/units/48/bishop_selected.png"
-dest_files=["res://.godot/imported/bishop_selected.png-98d3aa31d09391692de1cfb4b4b0aebe.ctex"]
+source_file="res://assets/art/ui/battle-reconstruction/units/ui_chud.png"
+dest_files=["res://.godot/imported/ui_chud.png-f63de0b0ed1a9e4d66255e5c45cf554c.ctex"]
 
 [params]
 

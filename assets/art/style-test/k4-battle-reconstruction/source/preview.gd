@@ -46,7 +46,7 @@ class Board extends Node2D:
 			var n=label(title,x,y+h/2-1,size,BEIGE)
 			if n>w-8: print("Wide: ",title," ",n,"/",w)
 	func unit(id,x,y,h,selected=false):
-		var path="units/%d/%s"%[h,TEAMS[id]]
+		var path="../../ui/battle-reconstruction/units/ui_"+TEAMS[id] if h==48 else "units/%d/%s"%[h,TEAMS[id]]
 		if selected: path+="_selected"
 		put(path,x-tex(path).get_width()/2,y-h-1)
 	func header(title,step):

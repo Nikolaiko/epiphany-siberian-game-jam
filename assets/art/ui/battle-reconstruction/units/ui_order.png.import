@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dcoeqscgqco6u"
-path="res://.godot/imported/check.png-1e1345c6e42706a74ced81d52c9fcbbb.ctex"
+uid="uid://fwdtdvjtuswk"
+path="res://.godot/imported/ui_order.png-e39d0f66e88b35372204f28d983b4eb1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/style-test/k4-battle-reconstruction/icons/check.png"
-dest_files=["res://.godot/imported/check.png-1e1345c6e42706a74ced81d52c9fcbbb.ctex"]
+source_file="res://assets/art/ui/battle-reconstruction/units/ui_order.png"
+dest_files=["res://.godot/imported/ui_order.png-e39d0f66e88b35372204f28d983b4eb1.ctex"]
 
 [params]
 

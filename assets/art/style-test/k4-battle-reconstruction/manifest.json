@@ -15,19 +15,129 @@
   ],
   "assets": [
     {
+      "file": "../../ui/battle-reconstruction/ui_check.png",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "../../ui/battle-reconstruction/ui_cross.png",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "../../ui/battle-reconstruction/units/ui_archers.png",
+      "width": 61,
+      "height": 50,
+      "state": "normal",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "../../ui/battle-reconstruction/units/ui_archers_selected.png"
+    },
+    {
+      "file": "../../ui/battle-reconstruction/units/ui_archers_selected.png",
+      "width": 61,
+      "height": 50,
+      "state": "selected",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "../../ui/battle-reconstruction/units/ui_archers.png"
+    },
+    {
+      "file": "../../ui/battle-reconstruction/units/ui_bishop.png",
+      "width": 61,
+      "height": 50,
+      "state": "normal",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "../../ui/battle-reconstruction/units/ui_bishop_selected.png"
+    },
+    {
+      "file": "../../ui/battle-reconstruction/units/ui_bishop_selected.png",
+      "width": 61,
+      "height": 50,
+      "state": "selected",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "../../ui/battle-reconstruction/units/ui_bishop.png"
+    },
+    {
+      "file": "../../ui/battle-reconstruction/units/ui_chud.png",
+      "width": 61,
+      "height": 50,
+      "state": "normal",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "../../ui/battle-reconstruction/units/ui_chud_selected.png"
+    },
+    {
+      "file": "../../ui/battle-reconstruction/units/ui_chud_selected.png",
+      "width": 61,
+      "height": 50,
+      "state": "selected",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "../../ui/battle-reconstruction/units/ui_chud.png"
+    },
+    {
+      "file": "../../ui/battle-reconstruction/units/ui_druzhina.png",
+      "width": 61,
+      "height": 50,
+      "state": "normal",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "../../ui/battle-reconstruction/units/ui_druzhina_selected.png"
+    },
+    {
+      "file": "../../ui/battle-reconstruction/units/ui_druzhina_selected.png",
+      "width": 61,
+      "height": 50,
+      "state": "selected",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "../../ui/battle-reconstruction/units/ui_druzhina.png"
+    },
+    {
+      "file": "../../ui/battle-reconstruction/units/ui_order.png",
+      "width": 61,
+      "height": 50,
+      "state": "normal",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "../../ui/battle-reconstruction/units/ui_order_selected.png"
+    },
+    {
+      "file": "../../ui/battle-reconstruction/units/ui_order_selected.png",
+      "width": 61,
+      "height": 50,
+      "state": "selected",
+      "anchor": [
+        30,
+        49
+      ],
+      "pair": "../../ui/battle-reconstruction/units/ui_order.png"
+    },
+    {
       "file": "backgrounds/bg_lake.png",
       "width": 640,
       "height": 360
-    },
-    {
-      "file": "icons/check.png",
-      "width": 16,
-      "height": 16
-    },
-    {
-      "file": "icons/cross.png",
-      "width": 16,
-      "height": 16
     },
     {
       "file": "icons/epiphany_k4.png",
@@ -517,116 +627,6 @@
         6
       ],
       "style": "ui/toolbar.tres"
-    },
-    {
-      "file": "units/48/archers.png",
-      "width": 61,
-      "height": 50,
-      "state": "normal",
-      "anchor": [
-        30,
-        49
-      ],
-      "pair": "units/48/archers_selected.png"
-    },
-    {
-      "file": "units/48/archers_selected.png",
-      "width": 61,
-      "height": 50,
-      "state": "selected",
-      "anchor": [
-        30,
-        49
-      ],
-      "pair": "units/48/archers.png"
-    },
-    {
-      "file": "units/48/bishop.png",
-      "width": 61,
-      "height": 50,
-      "state": "normal",
-      "anchor": [
-        30,
-        49
-      ],
-      "pair": "units/48/bishop_selected.png"
-    },
-    {
-      "file": "units/48/bishop_selected.png",
-      "width": 61,
-      "height": 50,
-      "state": "selected",
-      "anchor": [
-        30,
-        49
-      ],
-      "pair": "units/48/bishop.png"
-    },
-    {
-      "file": "units/48/chud.png",
-      "width": 61,
-      "height": 50,
-      "state": "normal",
-      "anchor": [
-        30,
-        49
-      ],
-      "pair": "units/48/chud_selected.png"
-    },
-    {
-      "file": "units/48/chud_selected.png",
-      "width": 61,
-      "height": 50,
-      "state": "selected",
-      "anchor": [
-        30,
-        49
-      ],
-      "pair": "units/48/chud.png"
-    },
-    {
-      "file": "units/48/druzhina.png",
-      "width": 61,
-      "height": 50,
-      "state": "normal",
-      "anchor": [
-        30,
-        49
-      ],
-      "pair": "units/48/druzhina_selected.png"
-    },
-    {
-      "file": "units/48/druzhina_selected.png",
-      "width": 61,
-      "height": 50,
-      "state": "selected",
-      "anchor": [
-        30,
-        49
-      ],
-      "pair": "units/48/druzhina.png"
-    },
-    {
-      "file": "units/48/order.png",
-      "width": 61,
-      "height": 50,
-      "state": "normal",
-      "anchor": [
-        30,
-        49
-      ],
-      "pair": "units/48/order_selected.png"
-    },
-    {
-      "file": "units/48/order_selected.png",
-      "width": 61,
-      "height": 50,
-      "state": "selected",
-      "anchor": [
-        30,
-        49
-      ],
-      "pair": "units/48/order.png"
     },
     {
       "file": "units/64/archers.png",

@@ -2,7 +2,12 @@ import fs from 'node:fs'
 import {fileURLToPath} from 'node:url'
 process.chdir(fileURLToPath(new URL('../',import.meta.url)))
 const units=['archers','bishop','chud','druzhina','order']
-const files=fs.readdirSync('.',{recursive:true}).filter(s=>s.endsWith('.png')).sort()
+const gameUI='../../ui/battle-reconstruction/'
+const smallUnits=gameUI+'units/ui_'
+const files=fs.readdirSync('.',{recursive:true}).filter(s=>s.endsWith('.png'))
+files.push(gameUI+'ui_check.png',gameUI+'ui_cross.png')
+for(const name of units) files.push(smallUnits+name+'.png',smallUnits+name+'_selected.png')
+files.sort()
 const catalog={canvas:[640,360],palette:'Resurrect 64',font:'res://assets/fonts/MrPixel.ttf',filter:'nearest',units,assets:[],previews:[]}
 for(const file of files) {
   const b=fs.readFileSync(file)
@@ -11,9 +16,9 @@ for(const file of files) {
   if(['backgrounds','preview'].includes(group) && (width!==640 || height!==360)) throw Error(file)
   if(group==='preview'){catalog.previews.push(file);continue}
   const a={file,width,height}
-  if(group==='units'){
+  if(group==='units' || file.startsWith(smallUnits)){
     const state=file.endsWith('_selected.png')?'selected':'normal'
-    if(height!==Number(sub)+2)throw Error(file)
+    if(height!==(group==='units'?Number(sub):48)+2)throw Error(file)
     a.state=state
     a.anchor=[Math.floor(width/2),height-1]
     a.pair=state==='normal'?file.replace('.png','_selected.png'):file.replace('_selected.png','.png')

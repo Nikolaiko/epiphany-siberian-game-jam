@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://qknjh2pc7uel"]
+
+[ext_resource type="Script" uid="uid://bbm1gx8od0o2b" path="res://data/unit_data.gd" id="1_7xr0h"]
+[ext_resource type="Texture2D" uid="uid://bfelwqfy34iv0" path="res://assets/art/ui/battle-reconstruction/units/ui_chud_selected.png" id="2_y0nxa"]
+[ext_resource type="Texture2D" uid="uid://b412p2ew2iwhc" path="res://assets/art/ui/battle-reconstruction/units/ui_chud.png" id="3_nge7n"]
+
+[resource]
+script = ExtResource("1_7xr0h")
+type = 2
+title = "Чудь"
+texture = ExtResource("3_nge7n")
+selected_texture = ExtResource("2_y0nxa")

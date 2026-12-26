@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://hwmbld8ydpg0"]
+
+[ext_resource type="PackedScene" uid="uid://ufe8wwm5yqw4" path="res://minigames/battle_reconstruction_minigame/subviews/unit_item/unit_item.tscn" id="1_0750j"]
+[ext_resource type="Script" uid="uid://y7a53tyin8wt" path="res://minigames/battle_reconstruction_minigame/subviews/units_panel/units_panel.gd" id="1_uayvo"]
+[ext_resource type="Resource" uid="uid://di4c2cotyvfwk" path="res://data/units/order.tres" id="2_yq830"]
+[ext_resource type="Resource" uid="uid://qknjh2pc7uel" path="res://data/units/chud.tres" id="3_xtj7p"]
+[ext_resource type="Resource" uid="uid://blfx3bvugf42n" path="res://data/units/archers.tres" id="4_uayvo"]
+[ext_resource type="Resource" uid="uid://duyy6hm0ye01x" path="res://data/units/novgorod.tres" id="5_cfu6b"]
+[ext_resource type="Resource" uid="uid://c5cg1vjjontl0" path="res://data/units/bishop.tres" id="6_0mmkr"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dcgts"]
+bg_color = Color(0.18039216, 0.13333334, 0.18431373, 1)
+border_width_top = 2
+border_color = Color(0.67058825, 0.5803922, 0.47843137, 1)
+
+[node name="UnitsPanel" type="PanelContainer" unique_id=846892420 node_paths=PackedStringArray("units")]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -96.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_dcgts")
+script = ExtResource("1_uayvo")
+units = [NodePath("Units/Order"), NodePath("Units/Chud"), NodePath("Units/Archers"), NodePath("Units/Novgorod"), NodePath("Units/Bishop")]
+
+[node name="Units" type="HBoxContainer" parent="." unique_id=1393317264]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 0
+
+[node name="Order" parent="Units" unique_id=323377259 instance=ExtResource("1_0750j")]
+layout_mode = 2
+unit_data = ExtResource("2_yq830")
+
+[node name="Chud" parent="Units" unique_id=172065846 instance=ExtResource("1_0750j")]
+layout_mode = 2
+unit_data = ExtResource("3_xtj7p")
+
+[node name="Archers" parent="Units" unique_id=1051292925 instance=ExtResource("1_0750j")]
+layout_mode = 2
+unit_data = ExtResource("4_uayvo")
+
+[node name="Novgorod" parent="Units" unique_id=1753086608 instance=ExtResource("1_0750j")]
+layout_mode = 2
+unit_data = ExtResource("5_cfu6b")
+
+[node name="Bishop" parent="Units" unique_id=723854546 instance=ExtResource("1_0750j")]
+layout_mode = 2
+unit_data = ExtResource("6_0mmkr")
